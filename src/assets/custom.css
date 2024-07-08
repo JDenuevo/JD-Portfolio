@@ -1,0 +1,15 @@
+/* CUSTOMIZED SCROLLBAR */
+body::-webkit-scrollbar {
+    width: 7px; /* width of the entire scrollbar */
+  }
+  
+  body::-webkit-scrollbar-track {
+    background: #262626;
+  }
+  
+  body::-webkit-scrollbar-thumb {
+    background-color: #525252; /* color of the scroll thumb */
+    border-radius: 5px; /* roundness of the scroll thumb */
+  }
+  
+  /* CUSTOMIZED NAVBAR */

@@ -1,5 +1,5 @@
 <template>
-  <main>
+  <main class="max-h-full">
     <Introduction />
   </main>
 </template>

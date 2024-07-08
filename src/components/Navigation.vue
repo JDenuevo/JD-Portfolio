@@ -1,7 +1,7 @@
 <template>
 
 <header class="flex flex-wrap md:justify-start md:flex-nowrap z-50 w-full text-sm">
-  <nav class="my-6 relative max-w-[85rem] w-full bg-white border border-gray-200 rounded-[36px] mx-5 py-3 px-4 md:flex md:items-center md:justify-between md:py-0 md:px-6 lg:px-8 xl:mx-auto dark:bg-neutral-800 dark:border-neutral-700" aria-label="Global">
+  <nav class="my-6 relative max-w-[85rem] w-full bg-white border border-gray-200 rounded-[36px] mx-5 py-3 px-4 md:flex md:items-center md:justify-between md:py-0 md:px-6 lg:px-8 xl:mx-8 dark:bg-neutral-800 dark:border-neutral-700" aria-label="Global">
     <div class="flex items-center justify-between">
       <a class="flex-none text-xl font-semibold my-4 dark:text-white" href="#" aria-label="Brand">
         <img :src="$jdlogo" width="80px" alt="Jhemar's Logo" />
@@ -15,10 +15,10 @@
     </div>
     <div id="navbar-collapse-with-animation" class="hs-collapse hidden overflow-hidden transition-all duration-300 basis-full grow md:block">
       <div class="flex flex-col md:flex-row md:items-center md:justify-end py-2 md:py-0 md:ps-7">
-        <RouterLink to="/" class="py-3 ps-px sm:px-3 font-medium text-blue-600 dark:text-blue-500 rounded-lg hover:bg-white">Home</RouterLink>
-        <RouterLink to="/about" class="py-3 ps-px sm:px-3 font-medium text-gray-500 hover:text-gray-400 dark:text-neutral-400 dark:hover:text-neutral-500">Works</RouterLink>
-        <RouterLink to="/about" class="py-3 ps-px sm:px-3 font-medium text-gray-500 hover:text-gray-400 dark:text-neutral-400 dark:hover:text-neutral-500">Works</RouterLink>
-      
+        <RouterLink to="/" class="py-3 ps-px sm:px-3 font-semibold text-lg text-blue-600 dark:text-blue-500 ease-in-out duration-300">Home</RouterLink>
+        <RouterLink to="/works" class="py-3 ps-px sm:px-3 font-semibold text-lg text-gray-500 hover:text-gray-400 dark:text-neutral-400 dark:hover:text-neutral-500 ease-in-out duration-300">Works</RouterLink>
+        <RouterLink to="/techstack" class="py-3 ps-px sm:px-3 font-semibold text-lg text-gray-500 hover:text-gray-400 dark:text-neutral-400 dark:hover:text-neutral-500 ease-in-out duration-300">Techstack</RouterLink>
+        <RouterLink to="/contact" class="py-3 ps-px sm:px-3 font-semibold text-lg text-gray-500 hover:text-gray-400 dark:text-neutral-400 dark:hover:text-neutral-500 ease-in-out duration-300">Contact</RouterLink>
       </div>
     </div>
   </nav>

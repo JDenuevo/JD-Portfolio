@@ -3,30 +3,37 @@
 </script>
 
 <template>
-<div class="grid gap-8 px-8">
-  <div class="">
-    <img src="/src/assets/images/intro.png" alt="" class="w-full object-cover rounded-lg self-center">
+
+<div class="grid px-8 md:grid-cols-2 md:items-center">
+
+  <div class="w-full flex justify-center">  
+    <img src="/src/assets/images/intro.png" alt="" class="w-max rounded-lg self-center">  
   </div>
-  <div class="flex-grow w-full flex flex-col justify-center py-auto">
-    <h1 class="font-semibold text-black text-5xl md:text-6xl">
+
+  <div class="w-full">
+    <h1 class="font-semibold text-white text-4xl md:text-5xl">
       Hi! I'm<span class="gradient-text"> Jhemar Denuevo</span>
     </h1>
-    <h1 class="font-semibold text-gray-500 text-3xl md:text-4xl">
+    <h1 class="font-semibold text-white text-2xl md:text-1xl my-4">
       Front-end Developer
     </h1>
-    <div class="max-w-4xl">
-      <p class="mt-5 text-neutral-400 text-lg">
-        It is a creative hub where imagination meets craftsmanship to transform ideas into tangible realities. At Preline Agency, we specialize in turning conceptual visions into concrete forms, whether it be through design, artistry, or technological innovation.
+    <div class="">
+      <p class="text-neutral-300 text-lg text-justify">
+        An aspiring Front-end Developer. When it comes to designing and creating web and mobile applications, I have a creative imagination and a keen eye for aesthetics. My skills in color combinations can make applications more appealing to clients and users. It makes me happy when someone appreciates my designs, as it motivates me to improve and learn new things by collaborating with colleagues. I hope you will consider my application for the role I am seeking. Thank you very much!
       </p>
+    </div>
+    <div class="mt-5">
+      <button type="button" class="py-2 px-3 inline-flex items-center gap-x-2 text-sm font-medium rounded-xl border border-transparent bg-gray-900 text-white hover:bg-slate-800 transition disabled:opacity-50 disabled:pointer-events-none focus:outline-none focus:bg-lime-500">
+        Download Resume/CV
+      </button>
     </div>
   </div>
 </div>
 
 
 
-
-
 </template>
+
 <style scoped>
 .gradient-text {
   font-weight: bold;

@@ -1,6 +1,6 @@
 <template>
   <div>
-
+BOOTSTRAP
   </div>
 </template>
 

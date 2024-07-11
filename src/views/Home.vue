@@ -1,5 +1,5 @@
 <template>
-  <main class="max-h-full">
+  <main class="max-h-full py-10">
     <Introduction />
   </main>
 </template>

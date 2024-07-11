@@ -1,6 +1,6 @@
 <template>
   <div>
-
+TAILWIND
   </div>
 </template>
 

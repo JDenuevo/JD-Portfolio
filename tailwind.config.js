@@ -6,7 +6,12 @@ export default {
     './node_modules/preline/preline.js',
   ],
   theme: {
-    extend: {},
+    extend: {
+      colors: {
+        primary: '#00d9ff',
+        'primary-hover': '#00b8d1',
+      },
+    },
   },
   plugins: [
     require('preline/plugin'),

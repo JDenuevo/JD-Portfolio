@@ -1,10 +1,9 @@
 <template>
-  <main class="max-h-full py-10">
-    <Introduction />
-  </main>
+  <Navigation/>
+  <Introduction />
 </template>
 
 <script setup>
+import Navigation from '@/components/Navigation.vue';
 import Introduction from '../components/Introduction.vue';
-
 </script>

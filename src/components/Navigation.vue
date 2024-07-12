@@ -21,10 +21,10 @@
       </div>
       <div id="navbar-collapse-basic-content" class="max-h-full hidden overflow-hidden transition-all duration-300 basis-full grow sm:block">
         <div data-hs-scrollspy="#scrollspy" class="[--scrollspy-offset:220] md:[--scrollspy-offset:70] flex flex-col sm:flex-row sm:items-center sm:justify-end py-2 md:py-0 sm:pl-5">
-          <a class="text-lg py-3 pl-px sm:px-3 text-white hover:text-blue-500 leading-6 hs-scrollspy-active:text-blue-600 dark:hs-scrollspy-active:text-blue-500" href="#home">Home</a>
-          <a class="text-lg py-3 pl-px sm:px-3 text-white hover:text-blue-500 leading-6 hs-scrollspy-active:text-blue-600 dark:hs-scrollspy-active:text-blue-500" href="#works">Works</a>
-          <a class="text-lg py-3 pl-px sm:px-3 text-white hover:text-blue-500 leading-6 hs-scrollspy-active:text-blue-600 dark:hs-scrollspy-active:text-blue-500" href="#techstack">Techstack</a>
-          <a class="text-lg py-3 pl-px sm:px-3 text-white hover:text-blue-500 leading-6 hs-scrollspy-active:text-blue-600 dark:hs-scrollspy-active:text-blue-500" href="#contact">Contact</a>
+          <a class="text-lg py-3 pl-px sm:px-3 text-white hover:text-blue-500 leading-6 hs-scrollspy-active:text-blue-600 dark:hs-scrollspy-active:text-blue-500 transition-colors duration-300" href="#home">Home</a>
+          <a class="text-lg py-3 pl-px sm:px-3 text-white hover:text-blue-500 leading-6 hs-scrollspy-active:text-blue-600 dark:hs-scrollspy-active:text-blue-500 transition-colors duration-300" href="#works">Works</a>
+          <a class="text-lg py-3 pl-px sm:px-3 text-white hover:text-blue-500 leading-6 hs-scrollspy-active:text-blue-600 dark:hs-scrollspy-active:text-blue-500 transition-colors duration-300" href="#techstack">Techstack</a>
+          <a class="text-lg py-3 pl-px sm:px-3 text-white hover:text-blue-500 leading-6 hs-scrollspy-active:text-blue-600 dark:hs-scrollspy-active:text-blue-500 transition-colors duration-300" href="#contact">Contact</a>
         </div>
       </div>
     </nav>

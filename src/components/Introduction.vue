@@ -1,11 +1,11 @@
 <script setup>
-
+import { IconFileDescription } from '@tabler/icons-vue';
 </script>
 
 <template>
 
-<section class="max-h-full pt-20 pb-10">
-  <div class="grid px-8 md:grid-cols-2 md:items-center">
+<section class="max-h-full py-24">
+  <div class="grid gap-5 px-8 md:grid-cols-2 md:items-center">
 
     <div class="w-full flex justify-center">  
       <img src="/src/assets/images/intro.png" alt="" class="w-max rounded-lg self-center">  
@@ -23,9 +23,10 @@
           An aspiring Front-end Developer. When it comes to designing and creating web and mobile applications, I have a creative imagination and a keen eye for aesthetics. My skills in color combinations can make applications more appealing to clients and users. It makes me happy when someone appreciates my designs, as it motivates me to improve and learn new things by collaborating with colleagues. I hope you will consider my application for the role I am seeking. Thank you very much!
         </p>
       </div>
-      <div class="mt-5">
-        <button type="button" class="btn-primary">
-          Download Resume/CV
+      <div class="flex items-center mt-5">
+        <button type="button" class="btn-primary flex items-center text-white">
+          Download Resume
+          <IconFileDescription class="ml-2 size-5" stroke-width="2" />
         </button>
       </div>
     </div>

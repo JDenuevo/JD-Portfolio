@@ -1,5 +1,23 @@
 <template>
   <div>
+
+    <h3 class="text-5xl font-semibold text-center text-white">My Creative <span class="text-primary">Portfolio</span> Section</h3>
+  
+    <div class="flex justify-around items-center md:justify-center mt-10">
+      <button class="btn btn-primary mx-2">
+        All
+      </button>
+      <button class="btn btn-primary mx-2">
+        Native + Bootstrap
+      </button>
+      <button class="btn btn-primary mx-2">
+        VueJS + Tailwind
+      </button>
+      <button class="btn btn-primary mx-2">
+        Graphic Designs
+      </button>
+    </div>
+
     <Bootstrap />
     <Tailwind />
     <Graphic />

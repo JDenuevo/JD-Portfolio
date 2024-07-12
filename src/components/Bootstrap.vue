@@ -1,10 +1,8 @@
 <template>
   <section id="works">
-    <div class="max-w-[85rem] px-8 pt-5">
+    <div class="max-w-[85rem] px-8">
   
-      <h3 class="text-5xl font-semibold text-center text-white">My Creative <span class="text-primary">Portfolio</span> Section</h3>
-  
-      <div class="grid lg:grid-cols-3 md:grid-cols-2 sm:grid-cols-2 gap-4 items-center pt-20">
+      <div class="grid lg:grid-cols-3 md:grid-cols-2 sm:grid-cols-2 gap-4 items-center pt-10">
   
         <BootstrapCard
           v-for="(project, index) in projects"
@@ -23,7 +21,7 @@
           </template>
 
           <template #demo>
-            <router-link :to="project.demoLink" class="btn btn-primary mt-4 flex items-center justify-center px-4 py-2 rounded-lg text-white">
+            <router-link :to="project.demoLink" class="btn bg-slate-950 hover:bg-slate-900 mt-4 flex items-center justify-center px-4 py-2 rounded-lg text-white transition-colors duration-300">
               Check out Demo
               <IconCornerDownRight class="size-5 ml-2 text-white" stroke-width="2" />
             </router-link>
@@ -45,8 +43,8 @@
 <script setup>
 import { ref } from 'vue';
 import BootstrapCard from './BootstrapCard.vue';
-import { IconCornerDownRight } from '@tabler/icons-vue';
-import { IconBrandGithub } from '@tabler/icons-vue';
+import { IconCornerDownRight, IconBrandGithub} from '@tabler/icons-vue';
+
 const projects = ref([
   {
     image: '../src/assets/images/example.png',

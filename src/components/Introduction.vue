@@ -24,7 +24,7 @@ import { IconFileDescription } from '@tabler/icons-vue';
         </p>
       </div>
       <div class="flex items-center mt-5">
-        <button type="button" class="btn-primary flex items-center text-white">
+        <button type="button" class="btn-primary flex items-center">
           Download Resume
           <IconFileDescription class="ml-2 size-5" stroke-width="2" />
         </button>

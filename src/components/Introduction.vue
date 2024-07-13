@@ -4,7 +4,8 @@ import { IconFileDescription } from '@tabler/icons-vue';
 
 <template>
 
-<section class="max-h-full py-24">
+<section class="py-24">
+  
   <div class="grid gap-5 px-8 md:grid-cols-2 md:items-center">
 
     <div class="w-full flex justify-center">  
@@ -16,7 +17,7 @@ import { IconFileDescription } from '@tabler/icons-vue';
         Hi! I'm<span class="gradient-text"> Jhemar Denuevo</span>
       </h1>
       <h1 class="font-semibold text-white text-2xl md:text-1xl my-4">
-        Front-end Developer
+        Front-end Developer / UI/UX / Graphic Designer
       </h1>
       <div class="">
         <p class="text-neutral-300 text-lg text-justify">
@@ -24,8 +25,8 @@ import { IconFileDescription } from '@tabler/icons-vue';
         </p>
       </div>
       <div class="flex items-center mt-5">
-        <button type="button" class="btn-primary flex items-center">
-          Download Resume
+        <button type="button" class="bg-cyan-400 hover:bg-cyan-500 py-2 px-4 rounded-lg font-semibold transition-colors duration-500 text-gray-950 flex items-center">
+          View Resume
           <IconFileDescription class="ml-2 size-5" stroke-width="2" />
         </button>
       </div>

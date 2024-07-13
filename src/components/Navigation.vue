@@ -1,5 +1,5 @@
 <template>
-  <header :class="['sticky top-0 inset-x-0 flex flex-wrap sm:justify-start sm:flex-nowrap z-50 w-full text-sm py-4 transition-all duration-300', { 'bg-glassmorphism': isScrolled, 'bg-transparent': !isScrolled }]">
+  <header :class="['sticky top-0 inset-x-0 flex flex-wrap sm:justify-start sm:flex-nowrap z-50 w-full text-sm py-4 transition-all duration-500', { 'bg-glassmorphism': isScrolled, 'bg-transparent': !isScrolled }]">
     <nav class="relative max-w-[85rem] w-full mx-auto px-4 sm:flex sm:items-center sm:justify-between sm:px-6 lg:px-8" aria-label="Global">
       <div class="flex items-center justify-between">
         <a class="flex-none text-xl font-semibold dark:text-white" href="#" aria-label="Brand">
@@ -69,8 +69,7 @@ onMounted(() => {
 }
 
 .bg-glassmorphism {
-background: rgba( 27, 37, 54, 0.7 );
-box-shadow: 0 8px 32px 0 rgba( 31, 38, 135, 0.37 );
+box-shadow: 0 8px 40px 0 rgba( 31, 38, 135, 0.37 );
 backdrop-filter: blur( 10.5px );
 -webkit-backdrop-filter: blur( 10.5px );
 border-radius: 10px;

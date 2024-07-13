@@ -1,7 +1,7 @@
 <template>
   <div>
 
-    <h3 class="text-5xl font-semibold text-center text-white">You can also <span class="text-primary">Contact</span> me!</h3>
+    <h3 class="text-5xl font-semibold text-center text-white">You can also <span class="text-cyan-400">Contact</span> me!</h3>
   
     <IconBrandFacebook stroke={2} class="size-5"/>
     <IconBrandInstagram stroke={2} class="size-5"/>

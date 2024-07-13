@@ -6,32 +6,25 @@ import Contact from './views/Contact.vue';
 </script>
 
 <template>
-  <div class="bg-slate-900">
+  <div class="bg-slate-950">
 
-    <section id="home" class="max-h-full">
+    <section id="home" class="max-h-full bg-gradient-to-b from-slate-950 to-slate-900">
       <Home/>
     </section>
 
-    <!-- <section id="about" class="max-h-full">
-      <About/>
-    </section> -->
-  
-    <section id="works" class="max-h-full">
+    <section id="works" class="max-h-full bg-gradient-to-b from-slate-900 to-slate-950">
       <Works/>
     </section>
 
-    <section id="techstack" class="max-h-full">
+    <section id="techstack" class="max-h-full bg-gradient-to-b from-slate-950 to-slate-900">
       <Techstack/>
     </section>
 
-    <!-- <section id="testimonials" class="max-h-full">
-      <Testimonials/>
-    </section> -->
-
-    <section id="contact" class="max-h-full">
+    <section id="contact" class="max-h-full bg-gradient-to-b from-slate-900 to-slate-950">
       <Contact/>
     </section>
 
   </div>
 </template>
+
 

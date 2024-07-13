@@ -1,6 +1,8 @@
 <template>
   <Navigation/>
-  <Introduction />
+  <div class="flex justify-center mx-auto">
+    <Introduction />
+  </div>
 </template>
 
 <script setup>

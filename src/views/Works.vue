@@ -1,42 +1,77 @@
 <template>
   <div>
+    <h3 class="text-5xl font-semibold text-center text-white">My Creative <span class="text-cyan-400">Portfolio</span> Section</h3>
 
-    <h3 class="text-5xl font-semibold text-center text-white">My Creative <span class="text-primary">Portfolio</span> Section</h3>
-  
     <div class="flex justify-around items-center md:justify-center mt-10">
-      <button class="btn btn-primary mx-2">
+      <button
+        @click="filterWorks('all')"
+        :class="activeCategory === 'all' ? 'bg-cyan-400 hover:bg-cyan-500 py-2 px-4 rounded-lg font-semibold transition-colors duration-500 text-gray-950' : 'bg-gray-500 hover:bg-cyan-400 hover:text-gray-950 py-2 px-4 rounded-lg font-semibold transition-colors duration-500 text-white'"
+        class="btn mx-2"
+      >
         All
       </button>
-      <button class="btn btn-primary mx-2">
+      <button
+        @click="filterWorks('bootstrap')"
+        :class="activeCategory === 'bootstrap' ? 'bg-cyan-400 hover:bg-cyan-500 py-2 px-4 rounded-lg font-semibold transition-colors duration-500 text-gray-950' : 'bg-gray-500 hover:bg-cyan-400 hover:text-gray-950 py-2 px-4 rounded-lg font-semibold transition-colors duration-500 text-white'"
+        class="btn mx-2"
+      >
         Native + Bootstrap
       </button>
-      <button class="btn btn-primary mx-2">
+      <button
+        @click="filterWorks('tailwind')"
+        :class="activeCategory === 'tailwind' ? 'bg-cyan-400 hover:bg-cyan-500 py-2 px-4 rounded-lg font-semibold transition-colors duration-500 text-gray-950' : 'bg-gray-500 hover:bg-cyan-400 hover:text-gray-950 py-2 px-4 rounded-lg font-semibold transition-colors duration-500 text-white'"
+        class="btn mx-2"
+      >
         VueJS + Tailwind
       </button>
-      <button class="btn btn-primary mx-2">
+      <button
+        @click="filterWorks('graphic')"
+        :class="activeCategory === 'graphic' ? 'bg-cyan-400 hover:bg-cyan-500 py-2 px-4 rounded-lg font-semibold transition-colors duration-500 text-gray-950' : 'bg-gray-500 hover:bg-cyan-400 hover:text-gray-950 py-2 px-4 rounded-lg font-semibold transition-colors duration-500 text-white'"
+        class="btn mx-2"
+      >
         Graphic Designs
       </button>
     </div>
 
-    <Bootstrap />
-    <Tailwind />
-    <Graphic />
+    <div class="flex justify-center">
+      <transition name="fade" mode="out-in">
+        <div :key="activeCategory">
+          <Bootstrap v-if="activeCategory === 'all' || activeCategory === 'bootstrap'" />
+          <Tailwind v-if="activeCategory === 'all' || activeCategory === 'tailwind'" />
+          <Graphic v-if="activeCategory === 'all' || activeCategory === 'graphic'" />
+        </div>
+      </transition>
+    </div>
   </div>
 </template>
 
 <script setup>
+import { ref } from 'vue';
 import Bootstrap from '@/components/Bootstrap.vue';
 import Tailwind from '@/components/Tailwind.vue';
 import Graphic from '@/components/Graphic.vue';
+
+const activeCategory = ref('all');
+
+const filterWorks = (category) => {
+  activeCategory.value = category;
+};
 </script>
 
 <style scoped>
-.custom-card{
-background: rgba( 27, 37, 54, 0.7 );
-box-shadow: 0 8px 32px 0 rgba( 31, 38, 135, 0.37 );
-backdrop-filter: blur( 10.5px );
--webkit-backdrop-filter: blur( 10.5px );
-border-radius: 10px;
-border: 1px solid rgba( 255, 255, 255, 0.18 );
+.custom-card {
+  background: rgba(27, 37, 54, 0.7);
+  box-shadow: 0 8px 32px 0 rgba(31, 38, 135, 0.37);
+  backdrop-filter: blur(10.5px);
+  -webkit-backdrop-filter: blur(10.5px);
+  border-radius: 10px;
+  border: 1px solid rgba(255, 255, 255, 0.18);
+}
+.fade-enter-active, .fade-leave-active {
+  transition: opacity 0.5s ease-in-out, transform 0.5s ease-in-out;
+}
+.fade-enter-from, .fade-leave-to {
+  opacity: 0;
+  transform: scale(0.95);
 }
 </style>

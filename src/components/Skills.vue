@@ -1,6 +1,6 @@
 <template>
   <div class="">
-    <h3 class="text-5xl font-semibold text-center text-white">Techstack <span class="text-primary">&</span> Experience</h3>
+    <h3 class="text-5xl font-semibold text-center text-white">Techstack <span class="text-cyan-400">&</span> Experience</h3>
   </div>
 </template>
 

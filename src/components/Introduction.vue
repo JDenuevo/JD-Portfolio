@@ -4,7 +4,7 @@ import { IconFileDescription } from '@tabler/icons-vue';
 
 <template>
 
-<section class="py-24">
+<section class="max-w-[85rem] w-full flex py-24">
   
   <div class="grid gap-5 px-8 md:grid-cols-2 md:items-center">
 

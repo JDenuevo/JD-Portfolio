@@ -2,7 +2,7 @@
 
     <div class="max-w-[85rem] px-8">
   
-      <div class="grid lg:grid-cols-3 md:grid-cols-2 sm:grid-cols-2 gap-4 items-center pt-10">
+      <div class="grid lg:grid-cols-3 sm:grid-cols-2 gap-4 items-center pt-10">
   
         <BootstrapCard
           v-for="(project, index) in projects"
@@ -21,13 +21,13 @@
           </template>
 
           <template #demo>
-            <router-link :to="project.demoLink" class="btn bg-slate-950 hover:bg-slate-900 mt-4 flex items-center justify-center px-4 py-2 rounded-lg text-white transition-colors duration-300">
+            <router-link :to="project.demoLink" class="btn xs:text-xs mx-1 bg-slate-950 hover:bg-slate-900 mt-4 flex items-center justify-center px-4 py-2 rounded-lg text-white transition-colors duration-300">
               Check out Demo
               <IconCornerDownRight class="size-5 ml-2 text-white" stroke-width="2" />
             </router-link>
           </template>
           <template #github>
-            <router-link :to="project.githubLink" class="btn bg-gray-600 hover:bg-gray-500 mt-4 flex items-center justify-center px-4 py-2 rounded-lg text-white transition-colors duration-300">
+            <router-link :to="project.githubLink" class="btn xs:text-xs mx-1 bg-gray-600 hover:bg-gray-500 mt-4 flex items-center justify-center px-4 py-2 rounded-lg text-white transition-colors duration-300">
               Github Repository
               <IconBrandGithub class="size-5 ml-2 text-white" stroke-width="2" />
             </router-link>

@@ -1,11 +1,11 @@
 <template>
-  <div class="grid grid-cols-5 gap-3 px-5 py-4">
+  <div class="grid grid-cols-4 sm:grid-cols-3 md:grid-cols-4 gap-2 px-5 py-4">
     <!-- Example of dynamic Tooltip components in a grid layout -->
     <div v-for="(skill, index) in skillIcons" :key="index">
       <Tooltip>
         <!-- Slot for the icon (using the SVG file) -->
         <template v-slot:icon>
-          <img :src="skill.icon.path" alt="Skill Icon" width="60" height="60">
+          <img :src="skill.icon.path" alt="Skill Icon" width="100" height="100">
         </template>
         
         <!-- Slot for the tooltip text (can be dynamic) -->
@@ -38,6 +38,7 @@ import cpanelIcon from '../../src/assets/logos/icons8-cpanel.svg';
 import mysqlIcon from '../../src/assets/logos/icons8-mysql.svg';
 import npmIcon from '../../src/assets/logos/icons8-npm.svg';
 import androidIcon from '../../src/assets/logos/icons8-android-studio.svg';
+import phpIcon from '../../src/assets/logos/icons8-php-logo.svg';
 
 export default {
   name: 'Skills',
@@ -47,24 +48,24 @@ export default {
   data() {
     return {
       skillIcons: [
-        {icon: {path: html5Icon, }, tooltip: "HTML5"},
-        {icon: {path: cssIcon, }, tooltip: "CSS"},
-        {icon: {path: jsIcon, }, tooltip: "Javascript"},
-        {icon: {path: vueIcon, }, tooltip: "VueJS"},
-        {icon: {path: bootstrapIcon, }, tooltip: "Bootstrap"},
-        {icon: {path: tailwindIcon, }, tooltip: "Tailwind CSS"},
-        {icon: {path: githubIcon, }, tooltip: "Github"},
-        {icon: {path: gitIcon, }, tooltip: "Git"},
-        {icon: {path: figmaIcon, }, tooltip: "Figma"},
-        {icon: {path: photoshopIcon, }, tooltip: "Photoshop"},
-        {icon: {path: canvaIcon, }, tooltip: "HTML5"},
-        {icon: {path: flashIcon, }, tooltip: "HTML5"},
-        {icon: {path: vscodeIcon, }, tooltip: "HTML5"},
-        {icon: {path: cpanelIcon, }, tooltip: "HTML5"},
-        {icon: {path: mysqlIcon, }, tooltip: "HTML5"},
-        {icon: {path: figmaIcon, }, tooltip: "HTML5"},
-        {icon: {path: npmIcon, }, tooltip: "HTML5"},
-        {icon: {path: androidIcon, }, tooltip: "HTML5"},
+        { icon: { path: html5Icon }, tooltip: "Proficient in HTML5 usage." },
+        { icon: { path: cssIcon }, tooltip: "Skilled in CSS styling." },
+        { icon: { path: jsIcon }, tooltip: "Knowledgeable in JavaScript for interactive and engaging websites." },
+        { icon: { path: vueIcon }, tooltip: "Experienced with Vue3 JS in MVC/SPAs/Routing." },
+        { icon: { path: bootstrapIcon }, tooltip: "Familiar with Bootstrap for responsive web development." },
+        { icon: { path: tailwindIcon }, tooltip: "Knowledgeable in Tailwind CSS utility features." },
+        { icon: { path: githubIcon }, tooltip: "Experienced with GitHub for version control and collaboration." },
+        { icon: { path: gitIcon }, tooltip: "Proficient in Git using the CLI interface." },
+        { icon: { path: figmaIcon }, tooltip: "Skilled in Figma for UI/UX design and wireframing." },
+        { icon: { path: canvaIcon }, tooltip: "Proficient in Canva for presentations and designs." },
+        { icon: { path: photoshopIcon }, tooltip: "Experienced in basic Photoshop editing." },
+        { icon: { path: flashIcon }, tooltip: "Proficient in Adobe Flash for animations." },
+        { icon: { path: vscodeIcon }, tooltip: "Skilled in Visual Studio Code, utilizing its extensions." },
+        { icon: { path: androidIcon }, tooltip: "Familiar with Android development and XML files." },
+        { icon: { path: cpanelIcon }, tooltip: "Experienced with cPanel for web hosting environments." },
+        { icon: { path: mysqlIcon }, tooltip: "Knowledgeable in MySQL database management." },
+        { icon: { path: phpIcon }, tooltip: "Basic understanding of PHP fundamentals." },
+        { icon: { path: npmIcon }, tooltip: "Familiar with npm for package management." },
       ]
     };
   }

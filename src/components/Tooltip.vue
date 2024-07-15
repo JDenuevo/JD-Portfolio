@@ -1,6 +1,6 @@
 <template>
   <div @mouseover="showTooltip = true" @mouseleave="showTooltip = false" 
-       class="hs-tooltip-toggle flex p-0 flex-col justify-center items-center border-2 border-gray-100 rounded-lg hover:border-cyan-500 transition-all duration-300 transform hover:scale-110 relative">
+       class="hs-tooltip-toggle flex p-1 flex-col justify-center items-center border-2 border-gray-100 rounded-lg hover:border-cyan-500 transition-all duration-300 transform hover:scale-110 relative">
 
     <!-- Dynamic icon passed as prop -->
     <slot name="icon">
@@ -11,12 +11,12 @@
     </slot>
 
     <!-- Dynamic tooltip content passed as prop -->
-    <span class="hs-tooltip-content opacity-0 absolute -top-full left-1/2 transform -translate-x-1/2 py-2 px-4 text-sm font-medium text-white rounded shadow-sm bg-slate-800 transition-opacity duration-300 z-10"
+    <span class="hs-tooltip-content h-auto max-w-sm text-center opacity-0 absolute -top-full left-1/2 transform -translate-x-1/2 py-2 px-4 text-sm font-medium text-white rounded shadow-sm bg-slate-800 transition-opacity duration-300 z-10"
           :class="{ 'invisible opacity-0': !showTooltip, 'visible opacity-100': showTooltip }">
       <slot name="tooltip-text">Tooltip on top</slot>
       
       <!-- Adjust margin of arrow here -->
-      <svg class="absolute top-full left-1/2 transform -translate-x-1/2 text-slate-800 rotate-180" width="20" height="20" viewBox="0 0 20 20" fill="currentColor">
+      <svg class="absolute top-full left-1/2 transform -translate-y-1 -translate-x-1/2 text-slate-800 rotate-180" width="20" height="20" viewBox="0 0 20 20" fill="currentColor">
         <path d="M10 0L20 20H0z"/>
       </svg>
     </span>

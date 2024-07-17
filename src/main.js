@@ -6,7 +6,7 @@ import router from './router';
 import './assets/style.css';
 import "preline/preline";
 
-import jdLogo from './assets/logos/JD-Logo.png';
+import jdLogo from './assets/logos/JD.png';
 
 const app = createApp(App);
 

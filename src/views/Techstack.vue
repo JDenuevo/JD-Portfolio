@@ -1,8 +1,8 @@
 <template>
-  <div>
-    <h3 class="text-5xl font-semibold text-center text-white py-10">Techstack <span class="text-cyan-400">&</span> Experience</h3>
+  <div class="py-5 min-h-screen">
+    <h3 class="text-5xl font-semibold text-center text-white pb-5">Techstack <span class="text-cyan-400">&</span> Experience</h3>
     
-    <div class="max-w-[85rem] flex flex-col sm:flex-row justify-center w-full mx-auto">
+    <div class="flex flex-col sm:flex-row justify-center w-full mx-auto">
       <!-- Skills section -->
       <div class="order-1 sm:order-none">
         <Skills />

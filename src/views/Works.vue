@@ -1,5 +1,5 @@
 <template>
-  <div class="pt-4">
+  <div class="py-4">
     <h3 class="text-5xl font-semibold text-center text-white">My Creative <span class="text-cyan-400">Portfolio</span> Section</h3>
 
     <div class="flex justify-around items-center md:justify-center mt-10">

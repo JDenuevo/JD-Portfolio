@@ -1,6 +1,6 @@
 <template>
  
-    <div class="max-w-[85rem] px-8">
+    <div class="w-full px-8">
   
       <div class="grid lg:grid-cols-3 md:grid-cols-2 sm:grid-cols-2 gap-4 items-center pt-10">
   

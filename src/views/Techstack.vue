@@ -1,6 +1,8 @@
 <template>
-  <div class="py-5 min-h-screen">
-    <h3 class="text-5xl font-semibold text-center text-white pb-5">Techstack <span class="text-cyan-400">&</span> Experience</h3>
+  <div class="py-5 min-h-screen bg-gray-50 dark:bg-slate-900">
+    <h3 class="text-5xl font-semibold text-center text-gray-900 dark:text-white pb-5">
+      Techstack <span class="text-cyan-400 dark:text-cyan-300">&</span> Experience
+    </h3>
     
     <div class="flex flex-col sm:flex-row justify-center w-full mx-auto">
       <!-- Skills section -->
@@ -8,9 +10,8 @@
         <Skills />
       </div>
       
-      <!-- Vertical line (hidden on extra small to small screens, visible on medium to extra large screens) -->
-      <div class="hidden sm:block w-px bg-gray-300"></div>
-      
+      <div class="hidden sm:block w-px bg-gray-700 dark:bg-white"></div>
+
       <!-- Experience section -->
       <div class="order-3 sm:order-none">
         <Experience/>

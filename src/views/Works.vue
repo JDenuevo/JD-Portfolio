@@ -1,32 +1,34 @@
 <template>
-  <div class="py-4">
-    <h3 class="text-5xl font-semibold text-center text-white">My Creative <span class="text-cyan-400">Portfolio</span> Section</h3>
+  <div class="py-4 bg-gray-50 dark:bg-slate-900">
+    <h3 class="text-5xl font-semibold text-center text-gray-900 dark:text-white ">
+      My Creative <span class="text-cyan-400">Portfolio</span> Section
+    </h3>
 
     <div class="flex justify-around items-center md:justify-center mt-10">
       <button
         @click="filterWorks('all')"
-        :class="activeCategory === 'all' ? 'bg-cyan-400 hover:bg-cyan-500 py-2 px-4 rounded-lg font-semibold transition-colors duration-500 text-gray-950' : 'bg-gray-500 hover:bg-cyan-400 hover:text-gray-950 py-2 px-4 rounded-lg font-semibold transition-colors duration-500 text-white'"
+        :class="activeCategory === 'all' ? 'bg-cyan-400 hover:bg-cyan-500 py-2 px-4 rounded-lg font-semibold transition-colors duration-500 text-gray-950 dark:text-gray-900' : 'bg-gray-500 hover:bg-cyan-400 hover:text-gray-950 dark:bg-gray-700 dark:hover:bg-cyan-400 dark:hover:text-gray-900 py-2 px-4 rounded-lg font-semibold transition-colors duration-500 text-white'"
         class="btn mx-2"
       >
         All
       </button>
       <button
         @click="filterWorks('bootstrap')"
-        :class="activeCategory === 'bootstrap' ? 'bg-cyan-400 hover:bg-cyan-500 py-2 px-4 rounded-lg font-semibold transition-colors duration-500 text-gray-950' : 'bg-gray-500 hover:bg-cyan-400 hover:text-gray-950 py-2 px-4 rounded-lg font-semibold transition-colors duration-500 text-white'"
+        :class="activeCategory === 'bootstrap' ? 'bg-cyan-400 hover:bg-cyan-500 py-2 px-4 rounded-lg font-semibold transition-colors duration-500 text-gray-950 dark:text-gray-900' : 'bg-gray-500 hover:bg-cyan-400 hover:text-gray-950 dark:bg-gray-700 dark:hover:bg-cyan-400 dark:hover:text-gray-900 py-2 px-4 rounded-lg font-semibold transition-colors duration-500 text-white'"
         class="btn mx-2"
       >
         Native + Bootstrap
       </button>
       <button
         @click="filterWorks('tailwind')"
-        :class="activeCategory === 'tailwind' ? 'bg-cyan-400 hover:bg-cyan-500 py-2 px-4 rounded-lg font-semibold transition-colors duration-500 text-gray-950' : 'bg-gray-500 hover:bg-cyan-400 hover:text-gray-950 py-2 px-4 rounded-lg font-semibold transition-colors duration-500 text-white'"
+        :class="activeCategory === 'tailwind' ? 'bg-cyan-400 hover:bg-cyan-500 py-2 px-4 rounded-lg font-semibold transition-colors duration-500 text-gray-950 dark:text-gray-900' : 'bg-gray-500 hover:bg-cyan-400 hover:text-gray-950 dark:bg-gray-700 dark:hover:bg-cyan-400 dark:hover:text-gray-900 py-2 px-4 rounded-lg font-semibold transition-colors duration-500 text-white'"
         class="btn mx-2"
       >
         VueJS + Tailwind
       </button>
       <button
         @click="filterWorks('graphic')"
-        :class="activeCategory === 'graphic' ? 'bg-cyan-400 hover:bg-cyan-500 py-2 px-4 rounded-lg font-semibold transition-colors duration-500 text-gray-950' : 'bg-gray-500 hover:bg-cyan-400 hover:text-gray-950 py-2 px-4 rounded-lg font-semibold transition-colors duration-500 text-white'"
+        :class="activeCategory === 'graphic' ? 'bg-cyan-400 hover:bg-cyan-500 py-2 px-4 rounded-lg font-semibold transition-colors duration-500 text-gray-950 dark:text-gray-900' : 'bg-gray-500 hover:bg-cyan-400 hover:text-gray-950 dark:bg-gray-700 dark:hover:bg-cyan-400 dark:hover:text-gray-900 py-2 px-4 rounded-lg font-semibold transition-colors duration-500 text-white'"
         class="btn mx-2"
       >
         Graphic Designs
@@ -67,9 +69,11 @@ const filterWorks = (category) => {
   border-radius: 10px;
   border: 1px solid rgba(255, 255, 255, 0.18);
 }
+
 .fade-enter-active, .fade-leave-active {
   transition: opacity 0.5s ease-in-out, transform 0.5s ease-in-out;
 }
+
 .fade-enter-from, .fade-leave-to {
   opacity: 0;
   transform: scale(0.95);

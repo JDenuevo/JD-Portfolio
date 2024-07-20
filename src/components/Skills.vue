@@ -1,7 +1,7 @@
 <template>
-  <div class="grid grid-cols-4 sm:grid-cols-3 md:grid-cols-4 gap-2 px-5 py-5">
+  <div class="grid grid-cols-4 sm:grid-cols-3 md:grid-cols-4 gap-2 px-5 py-5 bg-gray-50 dark:bg-slate-900">
     <!-- Example of dynamic Tooltip components in a grid layout -->
-    <div v-for="(skill, index) in skillIcons" :key="index">
+    <div v-for="(skill, index) in skillIcons" :key="index" class="flex justify-center items-center">
       <Tooltip>
         <!-- Slot for the icon (using the SVG file) -->
         <template v-slot:icon>
@@ -10,7 +10,7 @@
         
         <!-- Slot for the tooltip text (can be dynamic) -->
         <template v-slot:tooltip-text>
-          {{ skill.tooltip }}
+          <span class="text-gray-900 dark:text-gray-200">{{ skill.tooltip }}</span>
         </template>
       </Tooltip>
     </div>
@@ -73,5 +73,8 @@ export default {
 </script>
 
 <style scoped>
-/* Add scoped styles here */
+/* Optional: Additional styles for better presentation */
+.grid > div {
+  transition: background-color 0.3s ease, color 0.3s ease;
+}
 </style>

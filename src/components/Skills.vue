@@ -39,6 +39,7 @@ import mysqlIcon from '../../src/assets/logos/icons8-mysql.svg';
 import npmIcon from '../../src/assets/logos/icons8-npm.svg';
 import androidIcon from '../../src/assets/logos/icons8-android-studio.svg';
 import phpIcon from '../../src/assets/logos/icons8-php-logo.svg';
+import viteIcon from '../../src/assets/logos/icons8-vite-logo.svg';
 
 export default {
   name: 'Skills',
@@ -66,6 +67,7 @@ export default {
         { icon: { path: mysqlIcon }, tooltip: "Knowledgeable in MySQL database management." },
         { icon: { path: phpIcon }, tooltip: "Basic understanding of PHP fundamentals." },
         { icon: { path: npmIcon }, tooltip: "Familiar with npm for package management." },
+        { icon: { path: viteIcon }, tooltip: "Knowledgeable in Vite along with VueJS" },
       ]
     };
   }

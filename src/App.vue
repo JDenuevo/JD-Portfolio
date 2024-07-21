@@ -28,7 +28,7 @@ const toggleTheme = () => {
 
 </script>
 <template>
-  <div :class="{ 'dark': isDarkMode }" class="bg-white dark:bg-slate-900 w-full min-h-screen transition-colors duration-500">
+  <div :class="{ 'dark': isDarkMode }" class="w-full p-0 dark:bg-slate-900 transition-colors duration-500">
     <Navigation @toggle-theme="toggleTheme"/>
     <main id="content" :class="{'bg-slate-50': !isDarkMode, 'bg-slate-900': isDarkMode}">
       <div id="scrollspy">

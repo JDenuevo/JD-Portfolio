@@ -5,7 +5,7 @@ import router from './router';
 import './assets/style.css';
 import 'preline/preline';
 
-import jdLogo from './assets/logos/JD.png';
+import jdLogo from './assets/logos/JD-dark.png';
 
 // Create the Vue app
 const app = createApp(App);

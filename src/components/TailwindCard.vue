@@ -1,5 +1,5 @@
 <template>
-  <div class="custom-card flex flex-col justify-center rounded-lg p-4 my-auto h-full bg-white dark:bg-gray-800 shadow-lg dark:shadow-gray-900">
+  <div class="custom-card flex flex-col justify-center rounded-lg p-4 my-auto h-full">
     <div>
       <slot name="image"></slot>
     </div>
@@ -22,10 +22,9 @@ export default {
 
 <style scoped>
 .custom-card {
-  /* Add light and dark mode styling here */
   background: rgba(255, 255, 255, 0.9); /* Light mode background */
-  backdrop-filter: blur(8px); /* Optional for a frosted glass effect */
-  -webkit-backdrop-filter: blur(8px); /* Optional for a frosted glass effect */
+  backdrop-filter: blur(8px); /* Frosted glass effect */
+  -webkit-backdrop-filter: blur(8px); /* Frosted glass effect */
   border-radius: 10px;
   box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1); /* Light mode shadow */
 }

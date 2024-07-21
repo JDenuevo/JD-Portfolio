@@ -1,21 +1,18 @@
 <script setup>
+import handIcon from '../../src/assets/logos/waving-hand.svg'
 </script>
 
 <template>
-  <section class="w-full px-8 flex items-center justify-center min-h-screen bg-gray-50 dark:bg-slate-900">
-    <div class="flex flex-row items-center w-full">
+  <section class="w-full flex items-center justify-center min-h-screen bg-gray-50 dark:bg-slate-900">
+    <div class="flex flex-row items-center">
 
-      <div class="w-full flex justify-center">  
-        <img src="/src/assets/images/intro.png" alt="Intro Image" class="w-max rounded-lg self-center">  
-      </div>
-
-      <div class="w-full max-w-3xl">
+      <div class="">
 
         <h1 class="font-semibold text-gray-900 dark:text-white text-4xl md:text-5xl">
-          Hi! I'm<span class="gradient-text"> Jhemar Denuevo</span>
+          Hi! I'm <img draggable="false" class="emoji size-10" alt="👋" :src="handIcon"><span class="gradient-text"> Jhemar Denuevo</span>
         </h1>
         <p class="font-normal text-gray-700 dark:text-gray-300 text-lg md:text-xl my-4">
-          Front-end Developer / UI/UX / Graphic Designer
+          
         </p>
         
         <!-- Optional description -->
@@ -34,6 +31,10 @@
         </div>
         
       </div>
+      <div class="w-full flex justify-center">  
+        <img src="/src/assets/images/intro.png" alt="Intro Image" class="w-max rounded-lg self-center">  
+      </div>
+
     </div>
   </section>
 </template>

@@ -9,7 +9,7 @@
           <img :src="project.image" class="w-fit rounded-lg">
         </template>
         <template #title>
-          <h3 class="text-xl font-normal text-center text-black dark:text-gray-100 my-2">{{ project.title }}</h3>
+          <h3 class="text-xl font-normal text-center text-gray-900 dark:text-gray-100 my-2">{{ project.title }}</h3>
         </template>
         <template #content>
           <ul class="text-gray-800 dark:text-gray-300 my-2 text-sm text-justify">
@@ -70,13 +70,17 @@ const projects = ref([
 </script>
 
 <style scoped>
+/* Ensuring the custom-card matches Tailwind's light and dark mode designs */
 .custom-card {
-  background: rgba(27, 37, 54, 0.7);
-  backdrop-filter: blur(10.5px);
-  -webkit-backdrop-filter: blur(10.5px);
+  background: rgba(255, 255, 255, 0.9); /* Light mode background */
+  backdrop-filter: blur(8px); /* Frosted glass effect */
+  -webkit-backdrop-filter: blur(8px); /* Frosted glass effect */
   border-radius: 10px;
+  box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1); /* Light mode shadow */
 }
-.custom-card:hover {
-  box-shadow: 0 8px 32px 0 rgba(31, 38, 135, 0.37);
+
+.dark .custom-card {
+  background: rgba(31, 41, 55, 0.7); /* Dark mode background */
+  box-shadow: 0 8px 16px rgba(0, 0, 0, 0.5); /* Dark mode shadow */
 }
 </style>

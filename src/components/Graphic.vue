@@ -19,7 +19,7 @@
   </div>
 </template>
 
-<script setup>
+<script>
 import { ref } from 'vue';
 import GraphicCard from './GraphicCard.vue';
 

@@ -47,7 +47,7 @@
   </div>
 </template>
 
-<script setup>
+<script>
 import { ref } from 'vue';
 import NoFrameworkCard from './NoFrameworkCard.vue';
 import { IconEye, IconBrandGithub } from '@tabler/icons-vue';

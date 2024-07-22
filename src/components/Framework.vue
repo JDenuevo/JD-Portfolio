@@ -60,7 +60,7 @@ const projects = ref([
       'My Single Page Application Personal Portfolio using Vue3 JS and Vite',
     ],
     demoLink: 'https://jd-portfolio-eight.vercel.app/',
-    githubLink: 'https://github.com/JDenuevo/portfolio.git',
+    githubLink: 'https://github.com/JDenuevo',
   },
 ]);
 </script>

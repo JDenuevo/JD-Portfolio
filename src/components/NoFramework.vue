@@ -60,7 +60,7 @@ const projects = ref([
       'A marketing webpage dedicated to the Smart Indoor Plant Automatic Watering and Monitoring System. It provides information about the hardware, instructions, and a direct download link for the APK.',
     ],
     demoLink: 'https://plantiq.info',
-    githubLink: 'https://github.com/JDenuevo/PlantIQ.git',
+    githubLink: 'https://github.com/Jmsoqty/Plantiques-PLANTIQ.git',
   },
   {
     image: new URL('@/assets/images/plantiq-app.png', import.meta.url).href,
@@ -69,7 +69,7 @@ const projects = ref([
       'A mobile application web view for the Smart Indoor Plant Automatic Watering and Monitoring System. Users can remotely track their plants’ status and download the APK directly from the application.',
     ],
     demoLink: 'https://app.plantiq.info/index.php',
-    githubLink: 'https://github.com/JDenuevo/PlantIQ.git',
+    githubLink: 'https://github.com/Jmsoqty/Plantiques-PLANTIQ.git',
   },
   {
     image: new URL('@/assets/images/waps-web.png', import.meta.url).href,
@@ -77,7 +77,7 @@ const projects = ref([
     content: [
       'A web and mobile application for attendance tracking with face recognition. It manages employee check-in and check-out times for payroll purposes.',
     ],
-    demoLink: 'https://plantiq.info/',
+
     githubLink: 'https://github.com/JDenuevo/Attendance-Face-Recognition.git',
   },
   {
@@ -86,8 +86,8 @@ const projects = ref([
     content: [
       'A web application for ticketing management that tracks ticket statuses and includes a chat function for communication between admins and users.',
     ],
-    demoLink: 'https://plantiq.info/',
-    githubLink: 'https://github.com/JDenuevo/Attendance-Face-Recognition.git',
+    demoLink: 'https://bergsph.com/ticketing/signing_in.php',
+    githubLink: 'https://github.com/JDenuevo/BergsTicketing.git',
   },
   {
     image: new URL('@/assets/images/bergs-inventory-web.png', import.meta.url).href,
@@ -95,8 +95,8 @@ const projects = ref([
     content: [
       'A web application for inventory management. It allows for easy tracking of company inventory, including logs and counts, with both admin and user functionalities.',
     ],
-    demoLink: 'https://plantiq.info/',
-    githubLink: 'https://github.com/JDenuevo/Attendance-Face-Recognition.git',
+    demoLink: 'https://bergsph.com/ticketing/ims/pages/index.php',
+    githubLink: 'https://github.com/JDenuevo/Inventory-Management-System.git',
   },
   {
     image: new URL('@/assets/images/srcms-web.png', import.meta.url).href,
@@ -104,7 +104,7 @@ const projects = ref([
     content: [
       'An automated and computerized service record management system for the HR department at the University of Caloocan City.',
     ],
-    demoLink: '/another-demo',
+    
     githubLink: 'https://github.com/JDenuevo/SRCMS.git',
   },
   {

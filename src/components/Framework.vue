@@ -2,32 +2,38 @@
   <div class="w-full px-8">
     <div class="text-center py-5">
       <h1 class="font-bold sm:text-5xl lg:text-3xl lg:leading-tight text-gray-800 dark:text-gray-200">
-       <span class="text-cyan-300">Vue 3 JS</span>
+       <span class="text-cyan-400">Vue 3 JS</span>
       </h1>
     </div>
-    <div class="grid lg:grid-cols-4 sm:grid-cols-2 gap-4 items-center">
+    <div class="grid lg:grid-cols-3 sm:grid-cols-2 gap-4 items-center">
       <FrameworkCard
       v-for="(project, index) in projects"
         :key="index"
       >
         <template #image>
-          <img :src="project.image" class="w-fit rounded-lg">
+          <div class="w-full h-48">
+            <img :src="project.image" class="inset-0 w-full h-full object-cover rounded-lg">
+          </div>
         </template>
 
         <template #demo>
-          <router-link :to="project.demoLink" class="inline-flex items-center justify-center px-4 py-2 rounded-lg bg-gray-700 hover:bg-gray-600 text-white transition-colors duration-300">
-            <IconEye class="size-5 text-white" stroke-width="2" />
-          </router-link>
+          <template v-if="project.demoLink">
+            <a :href="project.demoLink" target="_blank" rel="noopener noreferrer" class="inline-flex items-center justify-center px-4 py-2 rounded-lg bg-gray-700 hover:bg-gray-600 text-white transition-colors duration-300">
+              <IconEye class="size-5 text-white" stroke-width="2" />
+            </a>
+          </template>
         </template>
 
         <template #github>
-          <router-link :to="project.githubLink" class="inline-flex items-center justify-center px-4 py-2 rounded-lg bg-gray-700 hover:bg-gray-600 text-white transition-colors duration-300">
-            <IconBrandGithub class="size-5 text-white" stroke-width="2" />
-          </router-link>
+          <template v-if="project.githubLink">
+            <a :href="project.githubLink" target="_blank" rel="noopener noreferrer" class="inline-flex items-center justify-center px-4 py-2 rounded-lg bg-gray-700 hover:bg-gray-600 text-white transition-colors duration-300">
+              <IconBrandGithub class="size-5 text-white" stroke-width="2" />
+            </a>
+          </template>
         </template>
 
         <template #title>
-          <h3 class="text-xl font-normal text-center text-black dark:text-gray-100 my-2">{{ project.title }}</h3>
+          <h3 class="text-md font-semibold text-center text-black dark:text-gray-100 mb-2">{{ project.title }}</h3>
         </template>
 
         <template #content>
@@ -35,6 +41,7 @@
             <li v-for="(item, idx) in project.content" :key="idx">{{ item }}</li>
           </ul>
         </template>
+
       </FrameworkCard>
     </div>
   </div>
@@ -47,40 +54,13 @@ import { IconEye, IconBrandGithub } from '@tabler/icons-vue';
 
 const projects = ref([
   {
-    image: '../src/assets/images/example.png',
-    title: 'PlantIQ',
+    image: '../src/assets/images/portfolio-vue.png',
+    title: 'Portfolio',
     content: [
-      'A Web & App application for automatic watering plants',
+      'My Single Page Application Personal Portfolio using Vue3 JS and Vite',
     ],
-    demoLink: '/demo',
-    githubLink: 'https://github.com/example',
-  },
-  {
-    image: '../src/assets/images/example.png',
-    title: 'Another Project',
-    content: [
-      'Another project description',
-    ],
-    demoLink: '/another-demo',
-    githubLink: 'https://github.com/another-example',
-  },
-  {
-    image: '../src/assets/images/example.png',
-    title: 'Third Project',
-    content: [
-      'Third project description',
-    ],
-    demoLink: '/third-demo',
-    githubLink: 'https://github.com/third-example',
-  },
-  {
-    image: '../src/assets/images/example.png',
-    title: 'Third Project',
-    content: [
-      'Third project description',
-    ],
-    demoLink: '/third-demo',
-    githubLink: 'https://github.com/third-example',
+    demoLink: './',
+    githubLink: 'https://github.com/JDenuevo/portfolio.git',
   },
 ]);
 </script>

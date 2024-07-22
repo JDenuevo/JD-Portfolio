@@ -2,32 +2,38 @@
   <div class="w-full px-8">
     <div class="text-center py-5">
       <h1 class="font-bold sm:text-5xl lg:text-3xl lg:leading-tight text-gray-800 dark:text-gray-200">
-       <span class="text-cyan-300">Native and Vanilla JS</span>
+       <span class="text-cyan-400">Native & Vanilla JS</span>
       </h1>
     </div>
-    <div class="grid lg:grid-cols-4 sm:grid-cols-2 gap-4 items-center">
+    <div class="grid lg:grid-cols-3 sm:grid-cols-2 gap-4 items-center">
       <NoFrameworkCard
-        v-for="(project, index) in projects"
+      v-for="(project, index) in projects"
         :key="index"
       >
         <template #image>
-          <img :src="project.image" class="w-fit rounded-lg">
+          <div class="w-full h-48">
+            <img :src="project.image" class="inset-0 w-full h-full object-cover rounded-lg">
+          </div>
         </template>
 
         <template #demo>
-          <router-link :to="project.demoLink" class="inline-flex items-center justify-center px-4 py-2 rounded-lg bg-gray-700 hover:bg-gray-600 text-white transition-colors duration-300">
-            <IconEye class="size-5 text-white" stroke-width="2" />
-          </router-link>
+          <template v-if="project.demoLink">
+            <a :href="project.demoLink" target="_blank" rel="noopener noreferrer" class="inline-flex items-center justify-center px-4 py-2 rounded-lg bg-gray-700 hover:bg-gray-600 text-white transition-colors duration-300">
+              <IconEye class="size-5 text-white" stroke-width="2" />
+            </a>
+          </template>
         </template>
 
         <template #github>
-          <router-link :to="project.githubLink" class="inline-flex items-center justify-center px-4 py-2 rounded-lg bg-gray-700 hover:bg-gray-600 text-white transition-colors duration-300">
-            <IconBrandGithub class="size-5 text-white" stroke-width="2" />
-          </router-link>
+          <template v-if="project.githubLink">
+            <a :href="project.githubLink" target="_blank" rel="noopener noreferrer" class="inline-flex items-center justify-center px-4 py-2 rounded-lg bg-gray-700 hover:bg-gray-600 text-white transition-colors duration-300">
+              <IconBrandGithub class="size-5 text-white" stroke-width="2" />
+            </a>
+          </template>
         </template>
 
         <template #title>
-          <h3 class="text-xl font-normal text-center text-black dark:text-gray-100 my-2">{{ project.title }}</h3>
+          <h3 class="text-md font-semibold text-center text-black dark:text-gray-100 mb-2">{{ project.title }}</h3>
         </template>
 
         <template #content>
@@ -44,48 +50,88 @@
 <script setup>
 import { ref } from 'vue';
 import NoFrameworkCard from './NoFrameworkCard.vue';
-import { IconEye , IconBrandGithub } from '@tabler/icons-vue';
+import { IconEye, IconBrandGithub } from '@tabler/icons-vue';
 
 const projects = ref([
   {
-    image: '../src/assets/images/example.png',
-    title: 'PlantIQ',
+    image: '../src/assets/images/plantiq-web.png',
+    title: 'PlantIQ | Webpage',
     content: [
-      'A Web & App application for automatic watering plants',
+      'A marketing webpage dedicated to the Smart Indoor Plant Automatic Watering and Monitoring System. It provides information about the hardware, instructions, and a direct download link for the APK.',
     ],
-    demoLink: '/demo', // Example demo link
-    githubLink: 'https://github.com/example', // Example GitHub link
+    demoLink: 'https://plantiq.info',
+    githubLink: 'https://github.com/JDenuevo/PlantIQ.git',
   },
   {
-    image: '../src/assets/images/example.png',
-    title: 'Another Project',
+    image: '../src/assets/images/plantiq-app.png',
+    title: 'PlantIQ | APK/Web View',
     content: [
-      'Another project description',
+      'A mobile application web view for the Smart Indoor Plant Automatic Watering and Monitoring System. Users can remotely track their plants’ status and download the APK directly from the application.',
     ],
-    demoLink: '/another-demo', // Example demo link
-    githubLink: 'https://github.com/another-example', // Example GitHub link
+    demoLink: 'https://app.plantiq.info/index.php',
+    githubLink: 'https://github.com/JDenuevo/PlantIQ.git',
   },
   {
-    image: '../src/assets/images/example.png',
-    title: 'Third Project',
+    image: '../src/assets/images/waps-web.png',
+    title: 'Bergs PH | Web App Attendance Monitoring System with Face Recognition',
     content: [
-      'Third project description',
+      'A web and mobile application for attendance tracking with face recognition. It manages employee check-in and check-out times for payroll purposes.',
     ],
-    demoLink: '/third-demo', // Example demo link
-    githubLink: 'https://github.com/third-example', // Example GitHub link
+    demoLink: 'https://plantiq.info/',
+    githubLink: 'https://github.com/JDenuevo/Attendance-Face-Recognition.git',
   },
   {
-    image: '../src/assets/images/example.png',
-    title: 'Fourth Project',
+    image: '../src/assets/images/bergs-ticketing-user-web.png',
+    title: 'Bergs PH | Ticketing Management System',
     content: [
-      'Fourth project description',
+      'A web application for ticketing management that tracks ticket statuses and includes a chat function for communication between admins and users.',
     ],
-    demoLink: '/third-demo', // Example demo link
-    githubLink: 'https://github.com/third-example', // Example GitHub link
+    demoLink: 'https://plantiq.info/',
+    githubLink: 'https://github.com/JDenuevo/Attendance-Face-Recognition.git',
+  },
+  {
+    image: '../src/assets/images/bergs-inventory-web.png',
+    title: 'Bergs PH | Inventory Management System',
+    content: [
+      'A web application for inventory management. It allows for easy tracking of company inventory, including logs and counts, with both admin and user functionalities.',
+    ],
+    demoLink: 'https://plantiq.info/',
+    githubLink: 'https://github.com/JDenuevo/Attendance-Face-Recognition.git',
+  },
+  {
+    image: '../src/assets/images/srcms-web.png',
+    title: 'Service Record Computerized Management System',
+    content: [
+      'An automated and computerized service record management system for the HR department at the University of Caloocan City.',
+    ],
+    demoLink: '/another-demo',
+    githubLink: 'https://github.com/JDenuevo/SRCMS.git',
+  },
+  {
+    image: '../src/assets/images/cfsms-web.png',
+    title: 'CFSMS',
+    content: [
+      'A commissioned project featuring a single landing page I created.',
+    ],
+    demoLink: 'https://bergsph.com/ticketing',
+    githubLink: 'https://github.com/third-example',
   },
 ]);
 </script>
 
+
 <style scoped>
-/* No additional changes needed here unless you want to adjust the layout or styles further */
+/* Ensure the custom-card matches Tailwind's light and dark mode designs */
+.custom-card {
+  background: rgba(255, 255, 255, 0.9); /* Light mode background */
+  backdrop-filter: blur(8px); /* Frosted glass effect */
+  -webkit-backdrop-filter: blur(8px); /* Frosted glass effect */
+  border-radius: 10px;
+  box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1); /* Light mode shadow */
+}
+
+.dark .custom-card {
+  background: rgba(31, 41, 55, 0.7); /* Dark mode background */
+  box-shadow: 0 8px 16px rgba(0, 0, 0, 0.5); /* Dark mode shadow */
+}
 </style>

@@ -52,7 +52,7 @@ import { ref } from 'vue';
 import NoFrameworkCard from './NoFrameworkCard.vue';
 import { IconEye, IconBrandGithub } from '@tabler/icons-vue';
 
-const projects = ref([
+const projects = ref([  
   {
     image: '../src/assets/images/plantiq-web.png',
     title: 'PlantIQ | Webpage',

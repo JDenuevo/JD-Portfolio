@@ -1,7 +1,7 @@
 <template>
-  <div class="py-4 bg-gray-50 dark:bg-slate-900">
+  <div class="w-full px-8 py-4 bg-gray-50 dark:bg-slate-900">
     <h3 class="text-5xl font-semibold text-center text-gray-900 dark:text-white ">
-      My Creative <span class="text-cyan-400">Portfolio</span> Section
+      Showcasing My <span class="text-cyan-400">Creative</span> Portfolio
     </h3>
 
     <div class="flex justify-around items-center md:justify-center mt-10">
@@ -17,14 +17,14 @@
         :class="activeCategory === 'bootstrap' ? 'bg-cyan-400 hover:bg-cyan-500 py-2 px-4 rounded-lg font-semibold transition-colors duration-500 text-gray-950 dark:text-gray-900' : 'bg-gray-500 hover:bg-cyan-400 hover:text-gray-950 dark:bg-gray-700 dark:hover:bg-cyan-400 dark:hover:text-gray-900 py-2 px-4 rounded-lg font-semibold transition-colors duration-500 text-white'"
         class="btn mx-2"
       >
-        Native + Bootstrap
+        No Frameworks
       </button>
       <button
         @click="filterWorks('tailwind')"
         :class="activeCategory === 'tailwind' ? 'bg-cyan-400 hover:bg-cyan-500 py-2 px-4 rounded-lg font-semibold transition-colors duration-500 text-gray-950 dark:text-gray-900' : 'bg-gray-500 hover:bg-cyan-400 hover:text-gray-950 dark:bg-gray-700 dark:hover:bg-cyan-400 dark:hover:text-gray-900 py-2 px-4 rounded-lg font-semibold transition-colors duration-500 text-white'"
         class="btn mx-2"
       >
-        VueJS + Tailwind
+      Vue JS Frameworks
       </button>
       <button
         @click="filterWorks('graphic')"
@@ -49,8 +49,8 @@
 
 <script setup>
 import { ref } from 'vue';
-import Bootstrap from '@/components/Bootstrap.vue';
-import Tailwind from '@/components/Tailwind.vue';
+import Bootstrap from '@/components/NoFramework.vue';
+import Tailwind from '@/components/Framework.vue';
 import Graphic from '@/components/Graphic.vue';
 
 const activeCategory = ref('all');

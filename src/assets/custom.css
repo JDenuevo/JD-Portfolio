@@ -20,6 +20,10 @@ body::-webkit-scrollbar-thumb {
 
 /* CUSTOMIZED NAVBAR */
 
+.floating-header {
+  animation: float 5s ease-in-out infinite;
+}
+
 .fira-sans-thin {
   font-family: "Fira Sans", sans-serif;
   font-weight: 100;

@@ -1,22 +1,27 @@
 <template>
-  <div class="custom-card flex flex-col justify-center rounded-lg p-4 my-auto h-full">
-    <div>
+  <div class="custom-card flex flex-col justify-center rounded-lg p-3 my-auto h-full relative group">
+    <div class="relative">
+      <!-- Buttons will appear on hover -->
+      <div class="absolute inset-0 flex items-center justify-center opacity-0 group-hover:opacity-100 transition-opacity duration-300">
+        <div class="flex space-x-2">
+          <slot name="demo"></slot>
+          <slot name="github"></slot>
+        </div>
+      </div>
+      <!-- Image slot -->
       <slot name="image"></slot>
     </div>
-    <div>
+    <!-- Title and content slots -->
+    <div class="mt-4">
       <slot name="title"></slot>
       <slot name="content"></slot>
-    </div>
-    <div class="flex justify-between">
-      <slot name="demo"></slot>
-      <slot name="github"></slot>
     </div>
   </div>
 </template>
 
 <script>
 export default {
-  name: 'BootstrapCard',
+  name: 'NoFrameworkCard',
 };
 </script>
 

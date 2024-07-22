@@ -1,42 +1,52 @@
 <script setup>
-import handIcon from '../../src/assets/logos/waving-hand.svg'
+import handIcon from '../../src/assets/logos/waving-hand.svg';
+import linkedinIcon from '../../src/assets/images/linkedin.png';
+import githubIcon from '../../src/assets/images/github.png';
+import facebookIcon from '../../src/assets/images/facebook.png';
+import TypeEffect from './TypeEffect.vue';
 </script>
 
 <template>
-  <section class="w-full flex items-center justify-center min-h-screen bg-gray-50 dark:bg-slate-900">
-    <div class="flex flex-row items-center">
+  <div class="min-h-screen flex flex-col md:flex-row items-center justify-around w-full md:w-5/6">
+    <div class="flex flex-col w-full md:w-1/2 text-center md:text-left my-2">
+      <h1 class="font-semibold text-gray-900 dark:text-white text-3xl sm:text-4xl md:text-5xl flex items-center justify-center md:justify-start">
+        Hi! 
+        <img draggable="false" class="emoji size-10 mx-2 wave-animation" alt="👋" :src="handIcon" />
+        I am
+      </h1>
 
-      <div class="">
+      <h2 class="gradient-text text-3xl sm:text-4xl md:text-5xl mt-2">
+        <TypeEffect />
+      </h2>
 
-        <h1 class="font-semibold text-gray-900 dark:text-white text-4xl md:text-5xl">
-          Hi! I'm <img draggable="false" class="emoji size-10" alt="👋" :src="handIcon"><span class="gradient-text"> Jhemar Denuevo</span>
-        </h1>
-        <p class="font-normal text-gray-700 dark:text-gray-300 text-lg md:text-xl my-4">
-          
-        </p>
-        
-        <!-- Optional description -->
-        <!--
-        <div>
-          <p class="text-gray-600 dark:text-gray-400 text-sm text-justify">
-            An aspiring Front-end Developer. When it comes to designing and creating web and mobile applications, I have a creative imagination and a keen eye for aesthetics. My skills in color combinations can make applications more appealing to clients and users. It makes me happy when someone appreciates my designs, as it motivates me to improve and learn new things by collaborating with colleagues. I hope you will consider my application for the role I am seeking. Thank you very much!
-          </p>
-        </div>
-        -->
-        
-        <div class="mt-5">
-          <button type="button" class="bg-cyan-400 hover:bg-cyan-500 text-xs sm:text-base py-2 px-4 rounded-lg font-semibold transition-colors duration-500 text-gray-950 dark:text-gray-900 flex items-center">
-            View Resume
-          </button>
-        </div>
-        
+      <p class="font-normal text-gray-700 dark:text-gray-300 text-base sm:text-lg md:text-2xl my-4">
+        Aspiring Front-end Developer based in Caloocan City, Metro Manila, Philippines.
+      </p>
+
+      <div class="flex flex-wrap justify-center md:justify-start space-x-4 items-center mt-5">
+        <a href="#" type="button" class="bg-cyan-400 hover:bg-cyan-500 text-xs sm:text-base py-2 px-4 rounded-lg font-semibold transition-colors duration-500 text-gray-950 dark:text-gray-900">
+          View Resume
+        </a>
+
+        <a href="https://www.linkedin.com/in/jhemar-denuevo-05498627b/" class="social-icon">
+          <img :src="linkedinIcon" alt="LinkedIn" class="w-10 h-10 rounded-full border-2 border-gray-300 hover:border-cyan-500 transition-colors duration-300" />
+        </a>
+        <a href="https://github.com/JDenuevo" class="social-icon">
+          <img :src="githubIcon" alt="GitHub" class="w-10 h-10 rounded-full border-2 border-gray-300 hover:border-cyan-500 transition-colors duration-300" />
+        </a>
+        <a href="https://www.facebook.com/jhhmmr/" class="social-icon">
+          <img :src="facebookIcon" alt="Facebook" class="w-10 h-10 rounded-full border-2 border-gray-300 hover:border-cyan-500 transition-colors duration-300" />
+        </a>
       </div>
-      <div class="w-full flex justify-center">  
-        <img src="/src/assets/images/intro.png" alt="Intro Image" class="w-max rounded-lg self-center">  
-      </div>
-
     </div>
-  </section>
+
+    <div class="relative w-full md:w-1/2 flex justify-center my-2">
+      <div class="relative w-fit rounded-lg">
+        <div class="absolute inset-0 border-transparent rounded-lg animate-border bg-gradient-to-br from-pink-400 via-purple-500 to-cyan-300"></div>
+        <img src="/src/assets/images/intro.png" draggable="false" alt="Intro Image" class="relative rounded-lg w-max object-cover" />
+      </div>
+    </div>
+  </div>
 </template>
 
 <style scoped>
@@ -45,17 +55,51 @@ import handIcon from '../../src/assets/logos/waving-hand.svg'
   color: transparent;
   background-clip: text;
   -webkit-background-clip: text;
-  background-image: linear-gradient(120deg, #FF6EC7, #6B3DE6, #18DCFA, #6B3DE6, #FF6EC7); /* Vaporwave retro colors */
-  background-size: 300% 100%; /* Adjusted to 300% for faster transition */
-  animation: gradient-animation 1s linear infinite; /* Adjusted animation duration */
+  background-image: linear-gradient(120deg, #FF6EC7, #6B3DE6, #18DCFA, #6B3DE6, #FF6EC7);
+  background-size: 300% 100%;
+  animation: gradient-animation 1s linear infinite;
 }
 
 @keyframes gradient-animation {
-  0% {
-    background-position: 0% 50%;
-  }
-  100% {
-    background-position: 100% 50%;
-  }
+  0% { background-position: 0% 50%; }
+  100% { background-position: 100% 50%; }
+}
+
+.wave-animation {
+  display: inline-block;
+  animation: wave 2s infinite;
+  transform-origin: 70% 70%;
+}
+
+@keyframes wave {
+  0% { transform: rotate(0deg); }
+  10% { transform: rotate(14deg); }
+  20% { transform: rotate(-8deg); }
+  30% { transform: rotate(14deg); }
+  40% { transform: rotate(-4deg); }
+  50% { transform: rotate(10deg); }
+  60% { transform: rotate(0deg); }
+  100% { transform: rotate(0deg); }
+}
+
+@keyframes borderAnimation {
+  0% { border-radius: 30% 70% 70% 30% / 30% 30% 70% 70%; }
+  25% { border-radius: 50% 50% 25% 25% / 25% 25% 50% 50%; }
+  50% { border-radius: 70% 30% 30% 70% / 70% 70% 30% 30%; }
+  75% { border-radius: 50% 50% 25% 25% / 25% 25% 50% 50%; }
+  100% { border-radius: 30% 70% 70% 30% / 30% 30% 70% 70%; }
+}
+
+.animate-border {
+  animation: borderAnimation 10s infinite;
+}
+
+.social-icon img {
+  transition: transform 0.3s, box-shadow 0.3s;
+}
+
+.social-icon:hover img {
+  transform: scale(1.1);
+  box-shadow: 0 4px 10px rgba(0, 0, 0, 0.1);
 }
 </style>

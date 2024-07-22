@@ -8,12 +8,12 @@
         <img :src="$jdlogo" width="50px">
       </a>
       <div class="sm:order-3 flex items-center gap-x-2">
-        <button type="button" class="hs-dark-mode-active:hidden block hs-dark-mode group items-center text-gray-600 hover:text-blue-600 font-medium dark:text-neutral-400 dark:hover:text-neutral-500" data-hs-theme-click-value="dark">
+        <button type="button" class="hs-dark-mode-active:hidden block hs-dark-mode group items-center text-black hover:text-cyan-400 font-medium dark:text-neutral-400 dark:hover:text-neutral-500" data-hs-theme-click-value="dark">
           <svg class="flex-shrink-0 size-4" xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
             <path d="M12 3a6 6 0 0 0 9 9 9 9 0 1 1-9-9Z"></path>
           </svg>
         </button>
-        <button type="button" class="hs-dark-mode-active:block hidden hs-dark-mode group items-center text-gray-600 hover:text-blue-600 font-medium dark:text-neutral-400 dark:hover:text-neutral-500" data-hs-theme-click-value="light">
+        <button type="button" class="hs-dark-mode-active:block hidden hs-dark-mode group items-center text-white hover:text-cyan-400 font-medium dark:text-white dark:hover:text-cyan-400" data-hs-theme-click-value="light">
           <svg class="flex-shrink-0 size-4" xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
             <circle cx="12" cy="12" r="4"></circle>
             <path d="M12 2v2"></path>
@@ -33,11 +33,11 @@
       </div>
       <div id="navbar-collapse-basic-content" class="hs-collapse hidden overflow-hidden transition-all duration-300 basis-full grow sm:grow-0 sm:basis-auto sm:block sm:order-2">
         <div data-hs-scrollspy="#scrollspy" class="[--scrollspy-offset:220] md:[--scrollspy-offset:70] flex flex-col mt-5 sm:flex-row sm:items-center sm:mt-0 sm:ps-5">
-          <a class="nav-link text-sm py-1 px-2 sm:px-3 dark:text-white hover:text-black leading-6 hs-scrollspy-active:text-cyan-400 hs-scrollspy-active:font-bold dark:hs-scrollspy-active:text-cyan-500 transition-colors duration-300" href="#home">HOME</a>
-          <a class="nav-link text-sm py-1 px-2 sm:px-3 dark:text-white hover:text-black leading-6 hs-scrollspy-active:text-cyan-400 hs-scrollspy-active:font-bold dark:hs-scrollspy-active:text-cyan-500 transition-colors duration-300" href="#about">ABOUT</a>
-          <a class="nav-link text-sm py-1 px-2 sm:px-3 dark:text-white hover:text-black leading-6 hs-scrollspy-active:text-cyan-400 hs-scrollspy-active:font-bold dark:hs-scrollspy-active:text-cyan-500 transition-colors duration-300" href="#works">WORKS</a>
-          <a class="nav-link text-sm py-1 px-2 sm:px-3 dark:text-white hover:text-black leading-6 hs-scrollspy-active:text-cyan-400 hs-scrollspy-active:font-bold dark:hs-scrollspy-active:text-cyan-500 transition-colors duration-300" href="#techstack">TECHSTACK</a>
-          <a class="nav-link text-sm py-1 px-2 sm:px-3 dark:text-white hover:text-black leading-6 hs-scrollspy-active:text-cyan-400 hs-scrollspy-active:font-bold dark:hs-scrollspy-active:text-cyan-500 transition-colors duration-300" href="#contact">CONTACT</a>
+          <a class="nav-link text-sm py-1 px-2 sm:px-3 dark:text-white hover:text-black leading-6 hs-scrollspy-active:text-cyan-300 hs-scrollspy-active:font-bold dark:hs-scrollspy-active:text-cyan-300 transition-colors duration-300" href="#home">HOME</a>
+          <a class="nav-link text-sm py-1 px-2 sm:px-3 dark:text-white hover:text-black leading-6 hs-scrollspy-active:text-cyan-300 hs-scrollspy-active:font-bold dark:hs-scrollspy-active:text-cyan-300 transition-colors duration-300" href="#about">ABOUT</a>
+          <a class="nav-link text-sm py-1 px-2 sm:px-3 dark:text-white hover:text-black leading-6 hs-scrollspy-active:text-cyan-300 hs-scrollspy-active:font-bold dark:hs-scrollspy-active:text-cyan-300 transition-colors duration-300" href="#works">WORKS</a>
+          <a class="nav-link text-sm py-1 px-2 sm:px-3 dark:text-white hover:text-black leading-6 hs-scrollspy-active:text-cyan-300 hs-scrollspy-active:font-bold dark:hs-scrollspy-active:text-cyan-300 transition-colors duration-300" href="#techstack">TECHSTACK</a>
+          <a class="nav-link text-sm py-1 px-2 sm:px-3 dark:text-white hover:text-black leading-6 hs-scrollspy-active:text-cyan-300 hs-scrollspy-active:font-bold dark:hs-scrollspy-active:text-cyan-300 transition-colors duration-300" href="#contact">CONTACT</a>
         </div>
       </div>
     </nav>
@@ -85,7 +85,6 @@ onUnmounted(() => {
 /* Glassmorphism effect */
 .bg-glassmorphism {
   background: rgba(255, 255, 255, 0.25); /* Default to light mode glass effect */
-  box-shadow: 0 2px 5px 0 rgba(31, 38, 135, 0.37);
   backdrop-filter: blur(10px);
   -webkit-backdrop-filter: blur(10px);
 }

@@ -13,38 +13,38 @@
         <template #image>
           <img :src="project.image" class="w-fit rounded-lg">
         </template>
-        
       </GraphicCard>
     </div>
   </div>
 </template>
 
-<script>
+<script setup>
 import { ref } from 'vue';
 import GraphicCard from './GraphicCard.vue';
 
+// Use the @ alias for image paths
 const projects = ref([
   {
-    image: '../../src/assets/images/example.png',
+    image: new URL('@/assets/images/example.png', import.meta.url).href,
   },
   {
-    image: '../../src/assets/images/example.png',
+    image: new URL('@/assets/images/example.png', import.meta.url).href,
   },
   {
-    image: '../../src/assets/images/example.png',
+    image: new URL('@/assets/images/example.png', import.meta.url).href,
   },
   {
-    image: '../../src/assets/images/example.png',
+    image: new URL('@/assets/images/example.png', import.meta.url).href,
   },
   {
-    image: '../../src/assets/images/example.png',
+    image: new URL('@/assets/images/example.png', import.meta.url).href,
   },
   {
-    image: '../../src/assets/images/example.png',
+    image: new URL('@/assets/images/example.png', import.meta.url).href,
   },
 ]);
 </script>
 
 <style scoped>
-/* No additional changes needed here unless you want to adjust the layout or styles further */
+/* Optional: Additional styles for better presentation */
 </style>

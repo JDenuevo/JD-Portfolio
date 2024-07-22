@@ -7,7 +7,7 @@
     </div>
     <div class="grid lg:grid-cols-3 sm:grid-cols-2 gap-4 items-center">
       <FrameworkCard
-      v-for="(project, index) in projects"
+        v-for="(project, index) in projects"
         :key="index"
       >
         <template #image>
@@ -54,7 +54,7 @@ import { IconEye, IconBrandGithub } from '@tabler/icons-vue';
 
 const projects = ref([
   {
-    image: '../../src/assets/images/portfolio-vue.png',
+    image: new URL('@/assets/images/portfolio-vue.png', import.meta.url).href,
     title: 'Portfolio',
     content: [
       'My Single Page Application Personal Portfolio using Vue3 JS and Vite',

@@ -25,22 +25,22 @@ import GraphicCard from './GraphicCard.vue';
 
 const projects = ref([
   {
-    image: '../src/assets/images/example.png',
+    image: '../../src/assets/images/example.png',
   },
   {
-    image: '../src/assets/images/example.png',
+    image: '../../src/assets/images/example.png',
   },
   {
-    image: '../src/assets/images/example.png',
+    image: '../../src/assets/images/example.png',
   },
   {
-    image: '../src/assets/images/example.png',
+    image: '../../src/assets/images/example.png',
   },
   {
-    image: '../src/assets/images/example.png',
+    image: '../../src/assets/images/example.png',
   },
   {
-    image: '../src/assets/images/example.png',
+    image: '../../src/assets/images/example.png',
   },
 ]);
 </script>

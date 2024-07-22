@@ -54,7 +54,7 @@ import { IconEye, IconBrandGithub } from '@tabler/icons-vue';
 
 const projects = ref([  
   {
-    image: '../src/assets/images/plantiq-web.png',
+    image: '../../src/assets/images/plantiq-web.png',
     title: 'PlantIQ | Webpage',
     content: [
       'A marketing webpage dedicated to the Smart Indoor Plant Automatic Watering and Monitoring System. It provides information about the hardware, instructions, and a direct download link for the APK.',
@@ -63,7 +63,7 @@ const projects = ref([
     githubLink: 'https://github.com/JDenuevo/PlantIQ.git',
   },
   {
-    image: '../src/assets/images/plantiq-app.png',
+    image: '../../src/assets/images/plantiq-app.png',
     title: 'PlantIQ | APK/Web View',
     content: [
       'A mobile application web view for the Smart Indoor Plant Automatic Watering and Monitoring System. Users can remotely track their plants’ status and download the APK directly from the application.',
@@ -72,7 +72,7 @@ const projects = ref([
     githubLink: 'https://github.com/JDenuevo/PlantIQ.git',
   },
   {
-    image: '../src/assets/images/waps-web.png',
+    image: '../../src/assets/images/waps-web.png',
     title: 'Bergs PH | Web App Attendance Monitoring System with Face Recognition',
     content: [
       'A web and mobile application for attendance tracking with face recognition. It manages employee check-in and check-out times for payroll purposes.',
@@ -81,7 +81,7 @@ const projects = ref([
     githubLink: 'https://github.com/JDenuevo/Attendance-Face-Recognition.git',
   },
   {
-    image: '../src/assets/images/bergs-ticketing-user-web.png',
+    image: '../../src/assets/images/bergs-ticketing-user-web.png',
     title: 'Bergs PH | Ticketing Management System',
     content: [
       'A web application for ticketing management that tracks ticket statuses and includes a chat function for communication between admins and users.',
@@ -90,7 +90,7 @@ const projects = ref([
     githubLink: 'https://github.com/JDenuevo/Attendance-Face-Recognition.git',
   },
   {
-    image: '../src/assets/images/bergs-inventory-web.png',
+    image: '../../src/assets/images/bergs-inventory-web.png',
     title: 'Bergs PH | Inventory Management System',
     content: [
       'A web application for inventory management. It allows for easy tracking of company inventory, including logs and counts, with both admin and user functionalities.',
@@ -99,7 +99,7 @@ const projects = ref([
     githubLink: 'https://github.com/JDenuevo/Attendance-Face-Recognition.git',
   },
   {
-    image: '../src/assets/images/srcms-web.png',
+    image: '../../src/assets/images/srcms-web.png',
     title: 'Service Record Computerized Management System',
     content: [
       'An automated and computerized service record management system for the HR department at the University of Caloocan City.',
@@ -108,7 +108,7 @@ const projects = ref([
     githubLink: 'https://github.com/JDenuevo/SRCMS.git',
   },
   {
-    image: '../src/assets/images/cfsms-web.png',
+    image: '../../src/assets/images/cfsms-web.png',
     title: 'CFSMS',
     content: [
       'A commissioned project featuring a single landing page I created.',

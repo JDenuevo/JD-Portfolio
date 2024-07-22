@@ -54,12 +54,12 @@ import { IconEye, IconBrandGithub } from '@tabler/icons-vue';
 
 const projects = ref([
   {
-    image: '../src/assets/images/portfolio-vue.png',
+    image: '../../src/assets/images/portfolio-vue.png',
     title: 'Portfolio',
     content: [
       'My Single Page Application Personal Portfolio using Vue3 JS and Vite',
     ],
-    demoLink: './',
+    demoLink: 'https://jd-portfolio-eight.vercel.app/',
     githubLink: 'https://github.com/JDenuevo/portfolio.git',
   },
 ]);

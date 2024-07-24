@@ -1,5 +1,6 @@
 <script setup>
 import { ref, watch } from 'vue';
+
 import Navigation from '@/components/Navigation.vue';
 import Home from './views/Home.vue';
 import About from './views/About.vue';
@@ -21,38 +22,35 @@ watch(isDarkMode, (newMode) => {
   localStorage.setItem('theme', newMode ? 'dark' : 'light');
 });
 
-// Toggle theme function
-const toggleTheme = () => {
-  isDarkMode.value = !isDarkMode.value;
-};
-
 </script>
 <template>
-  <div :class="{ 'dark': isDarkMode }" class="w-full p-0 bg-gray-50 dark:bg-slate-900 transition-colors duration-500">
-    <Navigation @toggle-theme="toggleTheme"/>
-    <main id="content" :class="{'bg-slate-50': !isDarkMode, 'bg-slate-900': isDarkMode}">
+  <div class="w-full p-0 bg-gray-50 dark:bg-slate-900 transition-colors duration-500">
+    <Navigation/>
+    <main id="content">
       <div id="scrollspy">
-        <section id="home" :class="{'bg-gradient-to-b from-slate-50 to-slate-100': !isDarkMode, 'bg-gradient-to-b from-slate-900 to-slate-950': isDarkMode}">
+        <section id="home">
           <Home/>
         </section>
 
-        <section id="about" :class="{'bg-gradient-to-b from-slate-100 to-slate-200': !isDarkMode, 'bg-gradient-to-b from-slate-900 to-slate-950': isDarkMode}">
+        <section id="about">
           <About/>
         </section>
 
-        <section id="works" :class="{'bg-gradient-to-b from-slate-100 to-slate-200': !isDarkMode, 'bg-gradient-to-b from-slate-900 to-slate-950': isDarkMode}">
+        <section id="works">
           <Works/>
         </section>
 
-        <section id="techstack" :class="{'bg-gradient-to-b from-slate-200 to-slate-300': !isDarkMode, 'bg-gradient-to-b from-slate-900 to-slate-950': isDarkMode}">
+        <section id="techstack">
           <Techstack/>
         </section>
 
-        <section id="contact" :class="{'bg-gradient-to-b from-slate-200 to-slate-300': !isDarkMode, 'bg-gradient-to-b from-slate-900 to-slate-950': isDarkMode}">
+        <section id="contact">
           <Contact/>
         </section>
       </div>
+
     </main>
   </div>
+
 </template>
 

@@ -113,7 +113,6 @@ const projects = ref([
     content: [
       'A commissioned project featuring a single landing page I created.',
     ],
-    demoLink: 'https://bergsph.com/ticketing',
     githubLink: 'https://github.com/third-example',
   },
 ]);

@@ -1,18 +1,18 @@
 <template>
   <section class="w-full min-h-screen bg-gray-50 dark:bg-slate-900 pt-5 flex flex-col items-center px-4">
-    <div class="text-center pb-5">
+    <div class="text-center pb-10">
       <h1 class="text-3xl font-bold sm:text-5xl lg:text-5xl lg:leading-tight text-gray-800 dark:text-gray-200">
         I believe exceptional <span class="text-cyan-500">design</span> propels toward <span class="text-cyan-500">success.</span>
       </h1>
     </div>
     <div class="flex flex-col md:flex-row items-center justify-between w-full md:w-4/5">
       <!-- Left Column: Images -->
-      <div class="flex flex-col md:w-1/2 items-center md:items-start">
-        <img src="/src/assets/images/intro.png" alt="">
+      <div class="flex flex-col md:w-1/2 items-center md:items-start my-auto py-5">
+        <img src="/src/assets/images/aboutme.svg" alt="">
       </div>
 
       <!-- Right Column: Text -->
-      <div class="flex flex-col md:w-1/2 text-center md:text-left">
+      <div class="flex flex-col md:w-1/2 text-center md:text-left my-auto py-5">
         <h2 class="text-3xl font-bold text-gray-900 dark:text-white mb-4 animate-float">
           <span class="text-cyan-400">About</span> Me
         </h2>

@@ -1,8 +1,11 @@
 <script setup>
-import handIcon from '../../src/assets/logos/waving-hand.svg';
-import linkedinIcon from '../../src/assets/images/linkedin.png';
-import githubIcon from '../../src/assets/images/github.png';
-import facebookIcon from '../../src/assets/images/facebook.png';
+import { useRouter } from 'vue-router';  // Ensure to import useRouter if needed
+const router = useRouter();  // Initialize the router
+
+import handIcon from '@/assets/logos/waving-hand.svg';  // Adjusted path
+import linkedinIcon from '@/assets/images/linkedin.png'; // Adjusted path
+import githubIcon from '@/assets/images/github.png';     // Adjusted path
+import facebookIcon from '@/assets/images/facebook.png'; // Adjusted path
 import TypeEffect from './TypeEffect.vue';
 </script>
 
@@ -24,9 +27,11 @@ import TypeEffect from './TypeEffect.vue';
       </p>
 
       <div class="flex flex-wrap justify-center md:justify-start space-x-4 items-center mt-5">
-        <a href="#" type="button" class="bg-cyan-400 hover:bg-cyan-500 text-xs sm:text-base py-2 px-4 rounded-lg font-semibold transition-colors duration-500 text-gray-950 dark:text-gray-900">
-          View Resume
-        </a>
+        <RouterLink to="/resume">
+          <button type="button" class="bg-cyan-400 hover:bg-cyan-500 text-xs sm:text-base py-2 px-4 rounded-lg font-semibold transition-colors duration-500 text-gray-950 dark:text-gray-900">
+            View Resume
+          </button>
+        </RouterLink>
 
         <a href="https://www.linkedin.com/in/jhemar-denuevo-05498627b/" class="social-icon">
           <img :src="linkedinIcon" alt="LinkedIn" class="w-10 h-10 rounded-full border-2 border-gray-300 hover:border-cyan-500 transition-colors duration-300" />
@@ -43,10 +48,11 @@ import TypeEffect from './TypeEffect.vue';
     <div class="relative w-full md:w-1/2 flex justify-center my-2">
       <div class="relative w-fit rounded-lg">
         <div class="absolute inset-0 border-transparent rounded-lg animate-border bg-gradient-to-br from-pink-400 via-purple-500 to-cyan-300"></div>
-        <img src="/src/assets/images/intro.png" draggable="false" alt="Intro Image" class="relative rounded-lg w-max object-cover" />
+        <img src="@/assets/images/intro.png" draggable="false" alt="Intro Image" class="relative rounded-lg w-max object-cover" />
       </div>
     </div>
   </div>
+  
 </template>
 
 <style scoped>

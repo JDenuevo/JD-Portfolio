@@ -1,46 +1,46 @@
 <template>
   <div class="w-full px-8 py-4 bg-gray-50 dark:bg-slate-900">
-    <h3 class="text-5xl font-semibold text-center text-gray-900 dark:text-white ">
+    <h3 class="text-5xl font-semibold text-center text-gray-900 dark:text-white">
       Showcasing My <span class="text-cyan-400">Creative</span> Portfolio
     </h3>
 
-    <div class="flex justify-around items-center md:justify-center mt-10">
+    <div class="flex flex-wrap justify-around items-center md:justify-center mt-10">
       <button
         @click="filterWorks('all')"
-        :class="activeCategory === 'all' ? 'bg-cyan-400 hover:bg-cyan-500 py-2 px-4 rounded-lg font-semibold transition-colors duration-500 text-gray-950 dark:text-gray-900' : 'bg-gray-500 hover:bg-cyan-400 hover:text-gray-950 dark:bg-gray-700 dark:hover:bg-cyan-400 dark:hover:text-gray-900 py-2 px-4 rounded-lg font-semibold transition-colors duration-500 text-white'"
-        class="btn mx-2"
+        :class="activeCategory === 'all' ? 'bg-cyan-400 hover:bg-cyan-500 py-2 px-4 sm:py-1 sm:px-2 rounded-lg font-semibold transition-colors duration-500 text-gray-950 dark:text-gray-900' : 'bg-gray-500 hover:bg-cyan-400 hover:text-gray-950 dark:bg-gray-700 dark:hover:bg-cyan-400 dark:hover:text-gray-900 py-2 px-4 sm:py-1 sm:px-2 rounded-lg font-semibold transition-colors duration-500 text-white'"
+        class="btn mx-2 my-1 sm:my-0"
       >
         All
       </button>
       <button
-        @click="filterWorks('bootstrap')"
-        :class="activeCategory === 'bootstrap' ? 'bg-cyan-400 hover:bg-cyan-500 py-2 px-4 rounded-lg font-semibold transition-colors duration-500 text-gray-950 dark:text-gray-900' : 'bg-gray-500 hover:bg-cyan-400 hover:text-gray-950 dark:bg-gray-700 dark:hover:bg-cyan-400 dark:hover:text-gray-900 py-2 px-4 rounded-lg font-semibold transition-colors duration-500 text-white'"
-        class="btn mx-2"
+        @click="filterWorks('noframeworks')"
+        :class="activeCategory === 'noframeworks' ? 'bg-cyan-400 hover:bg-cyan-500 py-2 px-4 sm:py-1 sm:px-2 rounded-lg font-semibold transition-colors duration-500 text-gray-950 dark:text-gray-900' : 'bg-gray-500 hover:bg-cyan-400 hover:text-gray-950 dark:bg-gray-700 dark:hover:bg-cyan-400 dark:hover:text-gray-900 py-2 px-4 sm:py-1 sm:px-2 rounded-lg font-semibold transition-colors duration-500 text-white'"
+        class="btn mx-2 my-1 sm:my-0"
       >
         No Frameworks
       </button>
       <button
-        @click="filterWorks('tailwind')"
-        :class="activeCategory === 'tailwind' ? 'bg-cyan-400 hover:bg-cyan-500 py-2 px-4 rounded-lg font-semibold transition-colors duration-500 text-gray-950 dark:text-gray-900' : 'bg-gray-500 hover:bg-cyan-400 hover:text-gray-950 dark:bg-gray-700 dark:hover:bg-cyan-400 dark:hover:text-gray-900 py-2 px-4 rounded-lg font-semibold transition-colors duration-500 text-white'"
-        class="btn mx-2"
+        @click="filterWorks('vuejs')"
+        :class="activeCategory === 'vuejs' ? 'bg-cyan-400 hover:bg-cyan-500 py-2 px-4 sm:py-1 sm:px-2 rounded-lg font-semibold transition-colors duration-500 text-gray-950 dark:text-gray-900' : 'bg-gray-500 hover:bg-cyan-400 hover:text-gray-950 dark:bg-gray-700 dark:hover:bg-cyan-400 dark:hover:text-gray-900 py-2 px-4 sm:py-1 sm:px-2 rounded-lg font-semibold transition-colors duration-500 text-white'"
+        class="btn mx-2 my-1 sm:my-0"
       >
-      Vue JS Frameworks
+        Vue JS
       </button>
-      <button
+      <!-- <button
         @click="filterWorks('graphic')"
-        :class="activeCategory === 'graphic' ? 'bg-cyan-400 hover:bg-cyan-500 py-2 px-4 rounded-lg font-semibold transition-colors duration-500 text-gray-950 dark:text-gray-900' : 'bg-gray-500 hover:bg-cyan-400 hover:text-gray-950 dark:bg-gray-700 dark:hover:bg-cyan-400 dark:hover:text-gray-900 py-2 px-4 rounded-lg font-semibold transition-colors duration-500 text-white'"
-        class="btn mx-2"
+        :class="activeCategory === 'graphic' ? 'bg-cyan-400 hover:bg-cyan-500 py-2 px-4 sm:py-1 sm:px-2 rounded-lg font-semibold transition-colors duration-500 text-gray-950 dark:text-gray-900' : 'bg-gray-500 hover:bg-cyan-400 hover:text-gray-950 dark:bg-gray-700 dark:hover:bg-cyan-400 dark:hover:text-gray-900 py-2 px-4 sm:py-1 sm:px-2 rounded-lg font-semibold transition-colors duration-500 text-white'"
+        class="btn mx-2 my-1 sm:my-0"
       >
         Graphic Designs
-      </button>
+      </button> -->
     </div>
 
     <div class="flex justify-center">
       <transition name="fade" mode="out-in">
         <div :key="activeCategory">
-          <Bootstrap v-if="activeCategory === 'all' || activeCategory === 'bootstrap'" />
-          <Tailwind v-if="activeCategory === 'all' || activeCategory === 'tailwind'" />
-          <Graphic v-if="activeCategory === 'all' || activeCategory === 'graphic'" />
+          <NoFramework v-if="activeCategory === 'all' || activeCategory === 'noframeworks'" />
+          <VueJS v-if="activeCategory === 'all' || activeCategory === 'vuejs'" />
+          <!-- <Graphic v-if="activeCategory === 'all' || activeCategory === 'graphic'" /> -->
         </div>
       </transition>
     </div>
@@ -49,9 +49,9 @@
 
 <script setup>
 import { ref } from 'vue';
-import Bootstrap from '@/components/NoFramework.vue';
-import Tailwind from '@/components/Framework.vue';
-import Graphic from '@/components/Graphic.vue';
+import NoFramework from '@/components/NoFramework.vue';
+import VueJS from '@/components/Framework.vue';
+// import Graphic from '@/components/Graphic.vue';
 
 const activeCategory = ref('all');
 

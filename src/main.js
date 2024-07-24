@@ -6,7 +6,7 @@ import './assets/style.css';
 
 import 'preline/preline';
 
-import jdLogo from './assets/logos/JD-dark.png';
+import jdLogo from './assets/logos/logo.svg';
 
 // Create the Vue app
 const app = createApp(App);

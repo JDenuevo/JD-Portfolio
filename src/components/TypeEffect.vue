@@ -12,7 +12,7 @@ const isDeleting = ref(false);
 const isTyping = ref(false);
 
 const type = () => {
-  if (isTyping.value) return; // Prevent multiple intervals from running simultaneously
+  if (isTyping.value) return;
   isTyping.value = true;
 
   if (isDeleting.value) {

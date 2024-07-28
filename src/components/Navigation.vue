@@ -56,7 +56,7 @@ const handleScroll = () => {
 
 onMounted(() => {
   window.addEventListener('scroll', handleScroll);
-  const collapse = HSCollapse.getInstance('#navbar-collapse-basic', true);
+  const collapse = HSCollapse.getInstance('#navbar-collapse-basic-content', true);
   const scrollSpy = HSScrollspy.getInstance('[data-hs-scrollspy="#scrollspy"]', true);
 
   scrollSpy.element.on('beforeScroll', () => {

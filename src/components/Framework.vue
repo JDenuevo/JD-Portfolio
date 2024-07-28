@@ -16,6 +16,14 @@
           </div>
         </template>
 
+        <template #technologies>
+          <div class="w-full flex justify-center space-x-2">
+            <div v-for="(item, idx) in project.technologies" :key="idx">
+              <img :src="item" class="w-6 h-6 hover:scale-110" draggable="false" alt="Technology icon">
+            </div>
+          </div>
+        </template>
+
         <template #demo>
           <template v-if="project.demoLink">
             <a :href="project.demoLink" target="_blank" rel="noopener noreferrer" class="inline-flex items-center justify-center px-4 py-2 rounded-lg bg-gray-700 hover:bg-gray-600 text-white transition-colors duration-300">
@@ -58,6 +66,16 @@ const projects = ref([
     title: 'Portfolio',
     content: [
       'My Single Page Application Personal Portfolio using Vue3 JS and Vite',
+    ],
+    technologies: [
+      new URL('@/assets/logos/icons8-vue-js.svg', import.meta.url).href,
+      new URL('@/assets/logos/icons8-vite-logo.svg', import.meta.url).href,
+      new URL('@/assets/logos/icons8-html5.svg', import.meta.url).href,
+      new URL('@/assets/logos/icons8-css.svg', import.meta.url).href,
+      new URL('@/assets/logos/icons8-javascript.svg', import.meta.url).href,
+      new URL('@/assets/logos/icons8-tailwind-css.svg', import.meta.url).href,
+      new URL('@/assets/logos/icons8-git.svg', import.meta.url).href,
+      // new URL('@/assets/logos/icons8-php-logo.svg', import.meta.url).href,
     ],
     demoLink: 'https://jd-portfolio-eight.vercel.app/',
     githubLink: 'https://github.com/JDenuevo',

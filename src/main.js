@@ -3,9 +3,7 @@ import App from './App.vue';
 import router from './router';
 
 import './assets/style.css';
-
 import 'preline/preline';
-
 import jdLogo from './assets/logos/logo.svg';
 
 // Create the Vue app

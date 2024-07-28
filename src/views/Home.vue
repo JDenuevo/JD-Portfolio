@@ -5,6 +5,7 @@ import linkedinIcon from '@/assets/images/linkedin.png'; // Adjusted path
 import githubIcon from '@/assets/images/github.png';     // Adjusted path
 import facebookIcon from '@/assets/images/facebook.png'; // Adjusted path
 import TypeEffect from '@/components/TypeEffect.vue';
+
 </script>
 
 <template>
@@ -21,7 +22,7 @@ import TypeEffect from '@/components/TypeEffect.vue';
         <TypeEffect />
       </h2>
 
-      <p class="font-normal text-gray-700 dark:text-gray-300 text-base sm:text-lg md:text-2xl my-4">
+      <p class="xs:mx-3 font-normal text-gray-700 dark:text-gray-300 text-base sm:text-lg md:text-2xl my-4">
         Aspiring Front-end Developer based in Caloocan City, Metro Manila, Philippines.
       </p>
 
@@ -111,4 +112,3 @@ import TypeEffect from '@/components/TypeEffect.vue';
   box-shadow: 0 4px 10px rgba(0, 0, 0, 0.1);
 }
 </style>
-

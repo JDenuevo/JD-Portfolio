@@ -16,6 +16,14 @@
           </div>
         </template>
 
+        <template #technologies>
+          <div class="w-full flex justify-center space-x-2">
+            <div v-for="(item, idx) in project.technologies" :key="idx">
+              <img :src="item" class="w-6 h-6 hover:scale-110" draggable="false" alt="Technology icon">
+            </div>
+          </div>
+        </template>
+
         <template #demo>
           <template v-if="project.demoLink">
             <a :href="project.demoLink" target="_blank" rel="noopener noreferrer" class="inline-flex items-center justify-center px-4 py-2 rounded-lg bg-gray-700 hover:bg-gray-600 text-white transition-colors duration-300">
@@ -59,6 +67,17 @@ const projects = ref([
     content: [
       'A marketing webpage dedicated to the Smart Indoor Plant Automatic Watering and Monitoring System. It provides information about the hardware, instructions, and a direct download link for the APK.',
     ],
+    technologies: [
+      new URL('@/assets/logos/icons8-html5.svg', import.meta.url).href,
+      new URL('@/assets/logos/icons8-css.svg', import.meta.url).href,
+      new URL('@/assets/logos/icons8-javascript.svg', import.meta.url).href,
+      new URL('@/assets/logos/icons8-bootstrap.svg', import.meta.url).href,
+      new URL('@/assets/logos/icons8-figma.svg', import.meta.url).href,
+      new URL('@/assets/logos/icons8-git.svg', import.meta.url).href,
+      new URL('@/assets/logos/icons8-cpanel.svg', import.meta.url).href,
+      new URL('@/assets/logos/icons8-mysql.svg', import.meta.url).href,
+      new URL('@/assets/logos/icons8-php-logo.svg', import.meta.url).href,
+    ],
     demoLink: 'https://plantiq.info',
     githubLink: 'https://github.com/Jmsoqty/Plantiques-PLANTIQ.git',
   },
@@ -67,6 +86,17 @@ const projects = ref([
     title: 'PlantIQ | APK/Web View',
     content: [
       'A mobile application web view for the Smart Indoor Plant Automatic Watering and Monitoring System. Users can remotely track their plants’ status and download the APK directly from the application.',
+    ],
+    technologies: [
+      new URL('@/assets/logos/icons8-html5.svg', import.meta.url).href,
+      new URL('@/assets/logos/icons8-css.svg', import.meta.url).href,
+      new URL('@/assets/logos/icons8-javascript.svg', import.meta.url).href,
+      new URL('@/assets/logos/icons8-bootstrap.svg', import.meta.url).href,
+      new URL('@/assets/logos/icons8-figma.svg', import.meta.url).href,
+      new URL('@/assets/logos/icons8-git.svg', import.meta.url).href,
+      new URL('@/assets/logos/icons8-cpanel.svg', import.meta.url).href,
+      new URL('@/assets/logos/icons8-mysql.svg', import.meta.url).href,
+      new URL('@/assets/logos/icons8-php-logo.svg', import.meta.url).href,
     ],
     demoLink: 'https://app.plantiq.info/index.php',
     githubLink: 'https://github.com/Jmsoqty/Plantiques-PLANTIQ.git',
@@ -77,6 +107,15 @@ const projects = ref([
     content: [
       'A web and mobile application for attendance tracking with face recognition. It manages employee check-in and check-out times for payroll purposes.',
     ],
+    technologies: [
+      new URL('@/assets/logos/icons8-html5.svg', import.meta.url).href,
+      new URL('@/assets/logos/icons8-css.svg', import.meta.url).href,
+      new URL('@/assets/logos/icons8-javascript.svg', import.meta.url).href,
+      new URL('@/assets/logos/icons8-bootstrap.svg', import.meta.url).href,
+      new URL('@/assets/logos/icons8-cpanel.svg', import.meta.url).href,
+      new URL('@/assets/logos/icons8-mysql.svg', import.meta.url).href,
+      new URL('@/assets/logos/icons8-php-logo.svg', import.meta.url).href,
+    ],
 
     githubLink: 'https://github.com/JDenuevo/Attendance-Face-Recognition.git',
   },
@@ -85,6 +124,15 @@ const projects = ref([
     title: 'Bergs PH | Ticketing Management System',
     content: [
       'A web application for ticketing management that tracks ticket statuses and includes a chat function for communication between admins and users.',
+    ],
+    technologies: [
+      new URL('@/assets/logos/icons8-html5.svg', import.meta.url).href,
+      new URL('@/assets/logos/icons8-css.svg', import.meta.url).href,
+      new URL('@/assets/logos/icons8-javascript.svg', import.meta.url).href,
+      new URL('@/assets/logos/icons8-bootstrap.svg', import.meta.url).href,
+      new URL('@/assets/logos/icons8-cpanel.svg', import.meta.url).href,
+      new URL('@/assets/logos/icons8-mysql.svg', import.meta.url).href,
+      new URL('@/assets/logos/icons8-php-logo.svg', import.meta.url).href,
     ],
     demoLink: 'https://bergsph.com/ticketing/signing_in.php',
     githubLink: 'https://github.com/JDenuevo/BergsTicketing.git',
@@ -95,6 +143,15 @@ const projects = ref([
     content: [
       'A web application for inventory management. It allows for easy tracking of company inventory, including logs and counts, with both admin and user functionalities.',
     ],
+    technologies: [
+      new URL('@/assets/logos/icons8-html5.svg', import.meta.url).href,
+      new URL('@/assets/logos/icons8-css.svg', import.meta.url).href,
+      new URL('@/assets/logos/icons8-javascript.svg', import.meta.url).href,
+      new URL('@/assets/logos/icons8-bootstrap.svg', import.meta.url).href,
+      new URL('@/assets/logos/icons8-cpanel.svg', import.meta.url).href,
+      new URL('@/assets/logos/icons8-mysql.svg', import.meta.url).href,
+      new URL('@/assets/logos/icons8-php-logo.svg', import.meta.url).href,
+    ],
     demoLink: 'https://bergsph.com/ticketing/ims/pages/index.php',
     githubLink: 'https://github.com/JDenuevo/Inventory-Management-System.git',
   },
@@ -104,7 +161,15 @@ const projects = ref([
     content: [
       'An automated and computerized service record management system for the HR department at the University of Caloocan City.',
     ],
-    
+    technologies: [
+      new URL('@/assets/logos/icons8-html5.svg', import.meta.url).href,
+      new URL('@/assets/logos/icons8-css.svg', import.meta.url).href,
+      new URL('@/assets/logos/icons8-javascript.svg', import.meta.url).href,
+      new URL('@/assets/logos/icons8-bootstrap.svg', import.meta.url).href,
+      new URL('@/assets/logos/icons8-cpanel.svg', import.meta.url).href,
+      new URL('@/assets/logos/icons8-mysql.svg', import.meta.url).href,
+      new URL('@/assets/logos/icons8-php-logo.svg', import.meta.url).href,
+    ],
     githubLink: 'https://github.com/JDenuevo/SRCMS.git',
   },
   {
@@ -112,6 +177,12 @@ const projects = ref([
     title: 'CFSMS',
     content: [
       'A commissioned project featuring a single landing page I created.',
+    ],
+    technologies: [
+      new URL('@/assets/logos/icons8-html5.svg', import.meta.url).href,
+      new URL('@/assets/logos/icons8-css.svg', import.meta.url).href,
+      new URL('@/assets/logos/icons8-javascript.svg', import.meta.url).href,
+      new URL('@/assets/logos/icons8-bootstrap.svg', import.meta.url).href,
     ],
     githubLink: 'https://github.com/third-example',
   },

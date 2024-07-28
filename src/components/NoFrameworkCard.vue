@@ -13,6 +13,7 @@
     </div>
     <!-- Title and content slots -->
     <div class="mt-4">
+      <slot name="technologies" class="my-2"></slot>
       <slot name="title"></slot>
       <slot name="content"></slot>
     </div>

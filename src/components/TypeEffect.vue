@@ -12,7 +12,8 @@ const isDeleting = ref(false);
 const isTyping = ref(false);
 
 const type = () => {
-  if (isTyping.value) return;
+  if (isTyping.value) return; // Prevent multiple intervals from running simultaneously
+
   isTyping.value = true;
 
   if (isDeleting.value) {
@@ -22,6 +23,10 @@ const type = () => {
     } else {
       isDeleting.value = false;
       index.value = (index.value + 1) % texts.length;
+      setTimeout(() => {
+        isTyping.value = false;
+      }, typingSpeed); // Delay before starting to type next text
+      return;
     }
   } else {
     if (charIndex.value < texts[index.value].length) {
@@ -30,15 +35,18 @@ const type = () => {
     } else {
       setTimeout(() => {
         isDeleting.value = true;
+        isTyping.value = false; // Allow the cursor to blink
       }, pauseTime);
+      return;
     }
   }
 
   setTimeout(() => {
     isTyping.value = false;
-  }, isDeleting.value ? 50 : 100);
+  }, typingSpeed);
 };
 
+// Use `useIntervalFn` to call the `type` function at regular intervals
 useIntervalFn(type, typingSpeed);
 </script>
 
@@ -51,7 +59,6 @@ useIntervalFn(type, typingSpeed);
   display: inline-block;
   white-space: nowrap;
 }
-
 .typed-cursor {
   display: inline-block;
   font-size: 1.2em; /* Increase size */
@@ -59,11 +66,9 @@ useIntervalFn(type, typingSpeed);
   color: black;
   animation: blink 0.7s infinite;
 }
-
 .dark .typed-cursor {
   color: white; /* Adjust for dark mode */
 }
-
 @keyframes blink {
   0%, 100% {
     opacity: 1;

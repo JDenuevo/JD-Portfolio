@@ -9,6 +9,7 @@
     "preview": "vite preview"
   },
   "dependencies": {
+    "@studio-freight/lenis": "^1.0.42",
     "@tabler/icons-vue": "^3.10.0",
     "@vueuse/core": "^10.11.0",
     "axios": "^1.7.2",

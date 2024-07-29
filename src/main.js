@@ -4,6 +4,8 @@ import router from './router';
 
 import './assets/style.css';
 import 'preline/preline';
+import setupLenis from './assets/scroll.js';
+
 import jdLogo from './assets/logos/logo.svg';
 
 // Create the Vue app
@@ -15,6 +17,9 @@ const link = document.createElement('link');
 link.rel = 'icon';
 link.href = jdLogo;
 document.head.appendChild(link);
+
+// Initialize Lenis
+setupLenis();
 
 // Use the router
 app.use(router);

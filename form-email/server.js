@@ -1,3 +1,4 @@
+require('dotenv').config();
 const express = require('express');
 const nodemailer = require('nodemailer');
 const bodyParser = require('body-parser');
@@ -15,8 +16,8 @@ app.use(bodyParser.urlencoded({ extended: true }));
 const transporter = nodemailer.createTransport({
   service: 'Gmail',
   auth: {
-    user: 'denuevojhemar.bsit@gmail.com', // Your email address
-    pass: 'ivqa jnvl vwbk jngn' // Your email password
+    user: process.env.EMAIL_USER,
+    pass: process.env.EMAIL_PASS
   }
 });
 
@@ -26,7 +27,7 @@ app.post('/submit', (req, res) => {
 
   const mailOptions = {
     from: email,
-    to: 'denuevojhemar.bsit@gmail.com', // Your email address
+    to: process.env.EMAIL_USER,
     subject: 'New Contact Form Submission',
     html: `
       <h2>Contact Form Submission</h2>

@@ -41,8 +41,10 @@ app.post('/submit', (req, res) => {
 
   transporter.sendMail(mailOptions, (error, info) => {
     if (error) {
+      console.error('Error sending email:', error); // Log error
       return res.status(500).send('Error: ' + error.toString());
     }
+    console.log('Email sent:', info.response); // Log success
     res.status(200).send('Success: ' + info.response);
   });
 });

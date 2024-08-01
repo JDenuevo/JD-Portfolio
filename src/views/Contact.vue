@@ -4,7 +4,7 @@
       Get in <span class="text-cyan-400">Touch</span> with Me!
     </h3>
 
-    <div class="w-full max-w-4xl bg-white dark:bg-gray-800 rounded-lg shadow-lg p-8 flex flex-col gap-8">
+    <div class="w-full max-w-4xl bg-gray-50 dark:bg-gray-900 rounded-lg shadow-lg p-8 flex flex-col gap-8">
       <form @submit.prevent="handleSubmit" class="space-y-6">
         <div class="flex gap-4">
           <div class="flex-1 relative">

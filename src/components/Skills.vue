@@ -1,5 +1,5 @@
 <template>
-  <div class="grid grid-cols-4 sm:grid-cols-3 md:grid-cols-4 gap-2 px-5 py-5 bg-gray-50 dark:bg-slate-900">
+  <div class="grid grid-cols-4 sm:grid-cols-3 md:grid-cols-4 gap-2 px-5 py-5">
     <!-- Example of dynamic Tooltip components in a grid layout -->
     <div v-for="(skill, index) in skillIcons" :key="index" class="flex justify-center items-center">
       <Tooltip>

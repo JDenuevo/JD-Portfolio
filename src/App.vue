@@ -70,8 +70,8 @@ const scrollToTop = () => {
       <button 
         v-if="showButton" 
         @click="scrollToTop"
-        class="fixed bottom-4 right-4 bg-cyan-400 text-white p-2 rounded-full shadow-lg hover:bg-cyan-500 transition-colors">
-        <IconCircleArrowUp stroke={2} class="w-10 h-10"/>
+        class="fixed bottom-4 right-4 bg-cyan-400 text-white rounded-full shadow-lg hover:bg-cyan-500 transition-colors">
+        <IconCircleArrowUp stroke={2} class="w-8 h-8"/>
       </button>
     </div>
   </main>

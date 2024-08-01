@@ -22,6 +22,7 @@ watch(isDarkMode, (newMode) => {
   document.documentElement.classList.toggle('dark', newMode);
   localStorage.setItem('theme', newMode ? 'dark' : 'light');
 });
+
 </script>
 
 <template>
@@ -29,7 +30,7 @@ watch(isDarkMode, (newMode) => {
     <Navigation />
     <main id="content">
       <div id="scrollspy">
-        <section id="home">
+        <section id="home" data-aos="fade-in" data-aos-duration="4000">
           <Home />
         </section>
         <section id="about">

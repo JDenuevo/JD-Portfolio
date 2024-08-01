@@ -10,7 +10,7 @@ import TypeEffect from '@/components/TypeEffect.vue';
 
 <template>
 <section class="w-full flex flex-col items-center bg-gray-50 dark:bg-slate-900">
-  <div class="min-h-screen flex flex-col md:flex-row items-center justify-around w-full md:w-5/6">
+  <div class="min-h-screen flex flex-col md:flex-row items-center justify-around w-full md:w-5/6" data-aos="zoom-in-up" data-aos-delay="0">
     <div class="flex flex-col w-full md:w-1/2 text-center md:text-left my-2">
       <h1 class="font-semibold text-gray-900 dark:text-white text-3xl sm:text-4xl md:text-5xl flex items-center justify-center md:justify-start">
         Hi! 

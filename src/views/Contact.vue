@@ -1,6 +1,6 @@
 <template>
-  <div class="min-h-screen flex flex-col items-center px-4 py-10 bg-gray-50 dark:bg-slate-900">
-    <h3 class="text-5xl font-semibold text-center text-gray-900 dark:text-white mb-8">
+  <div class="min-h-screen flex flex-col items-center px-4 bg-gradient-to-b from-gray-50 to-gray-100 dark:from-slate-950 dark:to-slate-900">
+    <h3 class="text-5xl font-semibold text-center text-gray-900 dark:text-white mb-8 md:mt-20 ">
       Get in <span class="text-cyan-400">Touch</span> with Me!
     </h3>
 

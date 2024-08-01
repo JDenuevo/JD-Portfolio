@@ -1,8 +1,5 @@
 <template>
-  <header :class="[
-      'sticky-header flex flex-wrap sm:justify-start sm:flex-nowrap z-50 text-sm py-4 transition-all duration-500',
-      { 'bg-light': isLightMode && !isScrolled, 'bg-glassmorphism': isScrolled && !isLightMode }
-    ]">
+  <header class="sticky bg-gray-50 dark:bg-slate-950 shadow-md top-0 z-50 py-4 flex flex-wrap sm:justify-start sm:flex-nowrap text-sm transition-all duration-500">
     <nav class="w-full mx-auto px-8 flex flex-wrap basis-full items-center justify-between" aria-label="Global">
       <a class="sm:order-1 flex-none text-xl font-semibold dark:text-white" alt="JD" href="#">
         <img :src="$jdlogo" width="50px">
@@ -32,7 +29,7 @@
         </button>
       </div>
       <div id="navbar-collapse-basic-content" class="hs-collapse hidden overflow-hidden transition-all duration-300 basis-full grow sm:grow-0 sm:basis-auto sm:block sm:order-2">
-        <div data-hs-scrollspy="#scrollspy" class="[--scrollspy-offset:220] md:[--scrollspy-offset:70] flex flex-col mt-5 sm:flex-row sm:items-center sm:mt-0 sm:ps-5">
+        <div data-hs-scrollspy="#scrollspy" class="flex flex-col mt-5 sm:flex-row sm:items-center sm:mt-0 sm:ps-5">
           <a class="nav-link text-sm py-1 px-2 sm:px-3 dark:text-white hover:text-black leading-6 hs-scrollspy-active:text-cyan-300 hs-scrollspy-active:font-bold dark:hs-scrollspy-active:text-cyan-300 transition-colors duration-300" href="#home">HOME</a>
           <a class="nav-link text-sm py-1 px-2 sm:px-3 dark:text-white hover:text-black leading-6 hs-scrollspy-active:text-cyan-300 hs-scrollspy-active:font-bold dark:hs-scrollspy-active:text-cyan-300 transition-colors duration-300" href="#about">ABOUT</a>
           <a class="nav-link text-sm py-1 px-2 sm:px-3 dark:text-white hover:text-black leading-6 hs-scrollspy-active:text-cyan-300 hs-scrollspy-active:font-bold dark:hs-scrollspy-active:text-cyan-300 transition-colors duration-300" href="#works">WORKS</a>
@@ -48,14 +45,13 @@
 import { ref, onMounted, onUnmounted } from 'vue';
 
 const isScrolled = ref(false);
-const isLightMode = ref(false); // Add a ref to track light/dark mode
-
 const handleScroll = () => {
   isScrolled.value = window.scrollY > 0;
 };
-
 onMounted(() => {
   window.addEventListener('scroll', handleScroll);
+
+  // Initialize collapse and scrollspy if needed
   const collapse = HSCollapse.getInstance('#navbar-collapse-basic-content', true);
   const scrollSpy = HSScrollspy.getInstance('[data-hs-scrollspy="#scrollspy"]', true);
 
@@ -75,56 +71,4 @@ onUnmounted(() => {
   window.removeEventListener('scroll', handleScroll);
 });
 </script>
-
-<style scoped>
-/* Light mode background color */
-.bg-light {
-  background: white; /* Solid white background for light mode */
-}
-
-/* Glassmorphism effect */
-.bg-glassmorphism {
-  background: rgba(255, 255, 255, 0.25); /* Default to light mode glass effect */
-  backdrop-filter: blur(10px);
-  -webkit-backdrop-filter: blur(10px);
-}
-
-/* Dark mode glassmorphism effect */
-.dark .bg-glassmorphism {
-  background: rgba(2, 6, 23, 0.25); /* Dark mode glass effect */
-}
-
-/* Sticky header behavior */
-.sticky-header {
-  position: sticky;
-  top: 0;
-  width: 100%;
-  transition: background-color 0.3s ease-in-out;
-}
-
-/* Text color for navigation links */
-.nav-link {
-  position: relative;
-  padding: 0.5rem 1rem; /* Adjusted for better spacing */
-  color: currentColor;
-}
-
-/* Active link indicator */
-.nav-link::after {
-  content: '';
-  position: absolute;
-  left: 0;
-  bottom: 0;
-  width: 0;
-  height: 2px; /* Adjusted for better visibility */
-  background-color: currentColor;
-  transition: width 0.3s ease-in-out;
-}
-
-.nav-link:hover::after,
-.nav-link:focus::after,
-.nav-link.active::after {
-  width: 95%;
-}
-</style>
 

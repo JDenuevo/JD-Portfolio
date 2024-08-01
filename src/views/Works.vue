@@ -1,6 +1,6 @@
 <template>
-  <div class="w-full px-8 py-4 bg-gray-50 dark:bg-slate-900">
-    <h3 class="text-5xl font-semibold text-center text-gray-900 dark:text-white">
+  <div class="w-full px-8 py-4 bg-gradient-to-b from-gray-50 to-gray-100 dark:from-slate-950 dark:to-slate-900">
+    <h3 class="text-5xl font-semibold text-center text-gray-900 dark:text-white md:mt-20 ">
       Showcasing My <span class="text-cyan-400">Creative</span> Portfolio
     </h3>
 

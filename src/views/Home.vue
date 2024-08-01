@@ -9,8 +9,8 @@ import TypeEffect from '@/components/TypeEffect.vue';
 </script>
 
 <template>
-<section class="w-full flex flex-col items-center bg-gray-50 dark:bg-slate-900">
-  <div class="min-h-screen flex flex-col md:flex-row items-center justify-around w-full md:w-5/6" data-aos="zoom-in-up" data-aos-delay="0">
+<section class="w-full flex flex-col items-center bg-main">
+  <div class="min-h-screen flex flex-col md:flex-row items-center justify-around w-full md:w-5/6">
     <div class="flex flex-col w-full md:w-1/2 text-center md:text-left my-2">
       <h1 class="font-semibold text-gray-900 dark:text-white text-3xl sm:text-4xl md:text-5xl flex items-center justify-center md:justify-start">
         Hi! 
@@ -22,7 +22,7 @@ import TypeEffect from '@/components/TypeEffect.vue';
         <TypeEffect />
       </h2>
 
-      <p class="xs:mx-3 font-normal text-gray-700 dark:text-gray-300 text-base sm:text-lg md:text-2xl my-4">
+      <p class="sm:mx-3 font-normal text-gray-700 dark:text-gray-300 text-base sm:text-lg md:text-2xl my-4">
         Aspiring Front-end Developer based in Caloocan City, Metro Manila, Philippines.
       </p>
 
@@ -111,4 +111,19 @@ import TypeEffect from '@/components/TypeEffect.vue';
   transform: scale(1.1);
   box-shadow: 0 4px 10px rgba(0, 0, 0, 0.1);
 }
+
+/* Background color and image layering */
+.bg-main {
+  background-color: #f9fafb;
+  background-image: url('../src/assets/images/bg-main-light-800w.jpg'); /* Light mode background image */
+  background-size: cover;
+  background-position: center;
+}
+
+.dark .bg-main {
+  background-color: #020617;
+  background-image: url('../src/assets/images/bg-main-dark-800w.jpg'); /* Dark mode background image */
+}
+
 </style>
+

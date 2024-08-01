@@ -8,6 +8,10 @@ export default {
   ],
   theme: {
     extend: {
+      colors: {
+        'dark-navy': '#0A0B10',
+        'extra-light-gray': '#FEFEFE',
+      },
     },
   },
   plugins: [

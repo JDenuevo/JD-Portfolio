@@ -1,6 +1,6 @@
 <template>
-  <div class="w-full px-8 py-5 min-h-screen bg-gray-50 dark:bg-slate-900">
-    <h3 class="text-5xl font-semibold text-center text-gray-900 dark:text-white pb-5">
+  <div class="w-full px-8 py-5 min-h-screen bg-gradient-to-b from-gray-100 to-gray-50 dark:from-slate-900 dark:to-slate-950">
+    <h3 class="md:mt-20 text-5xl font-semibold text-center text-gray-900 dark:text-white pb-5">
       Techstack <span class="text-cyan-400 dark:text-cyan-300">&</span> Experience
     </h3>
     

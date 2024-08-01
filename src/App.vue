@@ -1,5 +1,5 @@
 <script setup>
-import { ref, watch } from 'vue';
+import { ref, watch, onMounted, onUnmounted } from 'vue';
 import Navigation from '@/components/Navigation.vue';
 import Home from '@/views/Home.vue';
 import About from '@/views/About.vue';
@@ -7,8 +7,10 @@ import Works from '@/views/Works.vue';
 import Techstack from '@/views/Techstack.vue';
 import Contact from '@/views/Contact.vue';
 import vueIcon from '@/assets/logos/icons8-vue-js.svg';
+import { IconCircleArrowUp } from '@tabler/icons-vue';
 
 const isDarkMode = ref(false);
+const showButton = ref(false); // Define showButton ref
 
 // Initialize theme from localStorage
 const savedTheme = localStorage.getItem('theme');
@@ -24,6 +26,26 @@ watch(isDarkMode, (newMode) => {
 
 const isLightMode = ref(!isDarkMode.value); // Initialize with the opposite of dark mode
 
+// Handle scroll event
+const handleScroll = () => {
+  const scrollY = window.scrollY;
+  const windowHeight = window.innerHeight;
+  const scrollPercent = (scrollY / windowHeight) * 100;
+  
+  showButton.value = scrollPercent > 10;
+};
+
+// Add event listener on mount and cleanup on unmount
+onMounted(() => {
+  window.addEventListener('scroll', handleScroll);
+});
+onUnmounted(() => {
+  window.removeEventListener('scroll', handleScroll);
+});
+
+const scrollToTop = () => {
+  window.scrollTo({ top: 0, behavior: 'smooth' });
+};
 </script>
 
 <template>
@@ -45,6 +67,12 @@ const isLightMode = ref(!isDarkMode.value); // Initialize with the opposite of d
       <section id="contact">
         <Contact />
       </section>
+      <button 
+        v-if="showButton" 
+        @click="scrollToTop"
+        class="fixed bottom-4 right-4 bg-cyan-400 text-white p-3 rounded-full shadow-lg hover:bg-cyan-500 transition-colors">
+        <IconCircleArrowUp stroke={2} class="w-10 h-10"/>
+      </button>
     </div>
   </main>
   <footer class="w-full p-4 text-center text-gray-900 bg-gray-50 dark:bg-slate-900 dark:text-gray-100">

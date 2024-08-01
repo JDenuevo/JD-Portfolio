@@ -1,11 +1,9 @@
 <script setup>
-
 import handIcon from '@/assets/logos/waving-hand.svg';  // Adjusted path
 import linkedinIcon from '@/assets/images/linkedin.png'; // Adjusted path
 import githubIcon from '@/assets/images/github.png';     // Adjusted path
 import facebookIcon from '@/assets/images/facebook.png'; // Adjusted path
 import TypeEffect from '@/components/TypeEffect.vue';
-
 </script>
 
 <template>
@@ -126,4 +124,3 @@ import TypeEffect from '@/components/TypeEffect.vue';
 }
 
 </style>
-

@@ -1,9 +1,0 @@
-{
-  "version": 2,
-  "builds": [
-    { "src": "form-email/server.js", "use": "@vercel/node" }
-  ],
-  "routes": [
-    { "src": "/submit", "dest": "/form-email/server.js" }
-  ]
-}

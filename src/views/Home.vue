@@ -113,14 +113,14 @@ import TypeEffect from '@/components/TypeEffect.vue';
 /* Background color and image layering */
 .bg-main {
   background-color: #f9fafb;
-  background-image: url('../src/assets/images/bg-main-light-800w.jpg'); /* Light mode background image */
+  background-image: url('@/src/assets/images/bg-main-light-800w.jpg'); /* Light mode background image */
   background-size: cover;
   background-position: center;
 }
 
 .dark .bg-main {
   background-color: #020617;
-  background-image: url('../src/assets/images/bg-main-dark-800w.jpg'); /* Dark mode background image */
+  background-image: url('@/src/assets/images/bg-main-dark-800w.jpg'); /* Dark mode background image */
 }
 
 </style>

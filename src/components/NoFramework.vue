@@ -19,7 +19,7 @@
         <template #technologies>
           <div class="w-full flex justify-center space-x-2">
             <div v-for="(item, idx) in project.technologies" :key="idx">
-              <img :src="item" class="w-6 h-6 hover:scale-110" draggable="false" alt="Technology icon">
+              <img :src="item" class="w-6 h-6 hover:scale-110 transition-all duration-300" draggable="false" alt="Technology icon">
             </div>
           </div>
         </template>
@@ -79,7 +79,7 @@ const projects = ref([
       new URL('@/assets/logos/icons8-php-logo.svg', import.meta.url).href,
     ],
     demoLink: 'https://plantiq.info',
-    githubLink: 'https://github.com/Jmsoqty/Plantiques-PLANTIQ.git',
+    githubLink: 'https://github.com/JDenuevo/PlantIQ.git',
   },
   {
     image: new URL('@/assets/images/plantiq-app.png', import.meta.url).href,
@@ -99,7 +99,7 @@ const projects = ref([
       new URL('@/assets/logos/icons8-php-logo.svg', import.meta.url).href,
     ],
     demoLink: 'https://app.plantiq.info/index.php',
-    githubLink: 'https://github.com/Jmsoqty/Plantiques-PLANTIQ.git',
+    githubLink: 'https://github.com/JDenuevo/PlantIQ.git',
   },
   {
     image: new URL('@/assets/images/waps-web.png', import.meta.url).href,

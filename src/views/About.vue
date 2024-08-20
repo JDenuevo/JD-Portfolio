@@ -23,36 +23,42 @@
 
         <ul class="list-disc list-inside font-normal text-gray-700 dark:text-gray-300 mb-4 text-justify">
           <li class="font-bold flex items-center">
-            Web Development
-            <IconWorld stroke="2" class="ml-2 w-6 h-6" />
+            Software Development
           </li>
           <ul class="list-disc list-inside ml-6">
             <li class="flex items-center">
               <IconPoint stroke="2" class="w-4 h-4 mr-2" />
-              Proficient in vanilla JavaScript, Tailwind CSS, Vue.js, and Bootstrap.
+              Expertise in vanilla JavaScript, Tailwind CSS, Vue JS, and Bootstrap for crafting responsive and dynamic user interfaces.
             </li>
             <li class="flex items-center">
               <IconPoint stroke="2" class="w-4 h-4 mr-2" />
-              Experience in front-end web and mobile application development.
+              Developed and maintained front-end components for web and mobile applications, ensuring optimal performance across devices.
             </li>
             <li class="flex items-center">
               <IconPoint stroke="2" class="w-4 h-4 mr-2" />
-              Basic knowledge of back-end development with PHP and MySQL.
+              Familiar with integrating front-end code with back-end services using PHP and MySQL.
+            </li>
+            <li class="flex items-center">
+              <IconPoint stroke="2" class="w-4 h-4 mr-2" />
+              Experienced in API integration to connect web and app applications with third-party services, enhancing functionality.
             </li>
           </ul>
 
           <li class="font-bold flex items-center mt-4">
-            Hardware
-            <IconDevicesPc stroke="2" class="ml-2 w-6 h-6" />
+            IT Support
           </li>
           <ul class="list-disc list-inside ml-6">
             <li class="flex items-center">
               <IconPoint stroke="2" class="w-4 h-4 mr-2" />
-              Skilled in troubleshooting software and hardware issues.
+              Proficient in diagnosing and resolving software and hardware issues to ensure minimal downtime.
             </li>
             <li class="flex items-center">
               <IconPoint stroke="2" class="w-4 h-4 mr-2" />
-              Experience in installing various software applications.
+              Experienced in software installation and configuration, providing comprehensive IT support to end-users.
+            </li>
+            <li class="flex items-center">
+              <IconPoint stroke="2" class="w-4 h-4 mr-2" />
+              Knowledgeable in basic networking, such as including file sharing across LAN/WAN, ensuring seamless connectivity and data transfer.
             </li>
           </ul>
         </ul>
@@ -62,7 +68,7 @@
 </template>
 
 <script setup>
-import { IconPoint, IconDevicesPc, IconWorld } from '@tabler/icons-vue';
+import { IconPoint } from '@tabler/icons-vue';
 </script>
 
 <style scoped>

@@ -21,7 +21,7 @@ import TypeEffect from '@/components/TypeEffect.vue';
       </h2>
 
       <p class="sm:mx-3 font-normal text-gray-700 dark:text-gray-300 text-base sm:text-lg md:text-2xl my-4">
-        Aspiring Front-end Developer based in Caloocan City, Metro Manila, Philippines.
+        Aspiring Software Developer based in Caloocan City, Metro Manila, Philippines.
       </p>
 
       <div class="flex flex-wrap justify-center md:justify-start space-x-4 items-center mt-5">

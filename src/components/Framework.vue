@@ -19,7 +19,7 @@
         <template #technologies>
           <div class="w-full flex justify-center space-x-2">
             <div v-for="(item, idx) in project.technologies" :key="idx">
-              <img :src="item" class="w-6 h-6 hover:scale-110" draggable="false" alt="Technology icon">
+              <img :src="item" class="w-6 h-6 hover:scale-110 transition-all duration-300" draggable="false" alt="Technology icon">
             </div>
           </div>
         </template>
@@ -63,7 +63,7 @@ import { IconEye, IconBrandGithub } from '@tabler/icons-vue';
 const projects = ref([
   {
     image: new URL('@/assets/images/portfolio-vue.png', import.meta.url).href,
-    title: 'Portfolio',
+    title: 'Personal Portfolio',
     content: [
       'My Single Page Application Personal Portfolio using Vue3 JS and Vite',
     ],

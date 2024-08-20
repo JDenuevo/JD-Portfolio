@@ -2,7 +2,7 @@
 import { ref } from 'vue';
 import { useIntervalFn } from '@vueuse/core';
 
-const texts = ['Jhemar Denuevo', 'Front-end Developer', 'Graphic Designer'];
+const texts = ['Jhemar Denuevo', 'Front-end Developer', 'Web Designer'];
 const currentText = ref('');
 const index = ref(0);
 const charIndex = ref(0);
